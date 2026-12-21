@@ -2797,12 +2797,8 @@
         if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
       });
 
-      // reproducir el video apenas entra a la página — solo en desktop: en
-      // mobile el modal ocupa toda la pantalla y tapaba la página al entrar
-      if (!window.matchMedia('(max-width: 900px)').matches) {
-        video.muted = true;
-        openModal();
-      }
+      // El video ya no se abre solo al entrar (pedido de Gabo, 2026-12-21):
+      // tapaba la página. Se abre con el play del hero o "Ver cómo funciona".
     })();
 
     // hero-mobile-video: en mobile reproduce en loop mientras está en pantalla.
