@@ -78,4 +78,34 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
