@@ -17,6 +17,8 @@
     { "source": "/calendi/alternativa-a-agendapro", "destination": "/calendi/alternativas/alternativa-a-agendapro.html" },
     { "source": "/calendi/alternativa-a-booksy", "destination": "/calendi/alternativas/alternativa-a-booksy.html" },
     { "source": "/calendi/alternativa-a-fresha", "destination": "/calendi/alternativas/alternativa-a-fresha.html" },
+    { "source": "/calendi/en",  "destination": "/calendi/en/index.html" },
+    { "source": "/calendi/en/", "destination": "/calendi/en/index.html" },
     { "source": "/calendi/terminos",   "destination": "/calendi/terminos.html"   },
     { "source": "/calendi/privacidad", "destination": "/calendi/privacidad.html" },
     { "source": "/calendi/blog",       "destination": "/calendi/blog/index.html" },
