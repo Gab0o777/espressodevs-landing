@@ -13,7 +13,7 @@
     free:   { name: 'calendi Free', uyu: 0,    msgs: 0,    items: ['Turnos ilimitados en tu agenda', 'Link de reservas (hasta 30 reservas por mes desde el link)', 'Sincronización con Google Calendar o iPhone'] },
     solo:   { name: 'calendi Solo', uyu: 599,  msgs: 0,    items: ['Recordatorios y confirmaciones por email', 'Cobros con Mercado Pago sin comisión', 'Historial de visitas de cada cliente'] },
     soloia: { name: 'calendi Solo + IA', uyu: 999, msgs: 0, items: ['Todo lo del plan Solo', 'IA que contesta los mensajes de tus clientes', 'Cobros con Mercado Pago sin comisión'] },
-    pro:    { name: 'calendi Pro',  uyu: 1050, msgs: 300,  items: ['Hasta 3 profesionales', '300 mensajes de WhatsApp por mes', 'Recordatorios, confirmaciones y reagendas automáticas'] },
+    pro:    { name: 'calendi Pro',  uyu: 1050, msgs: 300,  items: ['Hasta 5 profesionales', '300 mensajes de WhatsApp por mes', 'Recordatorios, confirmaciones y reagendas automáticas'] },
     proia:  { name: 'calendi Pro + IA', uyu: 1799, msgs: 300, items: ['Todo lo del plan Pro', 'IA que contesta los mensajes de tus clientes', '300 mensajes de WhatsApp por mes'] },
     max:    { name: 'calendi Max',  uyu: 1590, msgs: 1000, items: ['Hasta 8 profesionales', '1.000 mensajes de WhatsApp por mes', 'Difusiones y mensajes desde tu propio número'] },
     maxia:  { name: 'calendi Max + IA', uyu: 3490, msgs: 1000, items: ['Todo lo del plan Max', 'IA que contesta los mensajes de tus clientes', '1.000 mensajes de WhatsApp por mes'] }
@@ -28,7 +28,7 @@
   function pick(p, t, needWa, needIa, needMax, needMp) {
     var msgs = needWa ? t * MSGS_PER_TURNO : 0;
     if (p > 8 || msgs > 1000) return { key: null, msgs: msgs };
-    if (p > 3 || needMax || msgs > 300) return { key: needIa ? 'maxia' : 'max', msgs: msgs };
+    if (p > 5 || needMax || msgs > 300) return { key: needIa ? 'maxia' : 'max', msgs: msgs };
     if (p > 1 || needWa) return { key: needIa ? 'proia' : 'pro', msgs: msgs };
     if (needIa) return { key: 'soloia', msgs: msgs };
     return { key: (needMp || t * LINK_SHARE > 30) ? 'solo' : 'free', msgs: msgs };

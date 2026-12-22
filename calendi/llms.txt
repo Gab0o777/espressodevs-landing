@@ -1,0 +1,58 @@
+# Calendi
+
+> Calendi es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
+
+Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodevs.com/calendi/precios · App Android: https://play.google.com/store/apps/details?id=com.turnix.app · Video: https://youtu.be/NWTh215P3e4
+
+## Precios (pesos uruguayos por mes, diciembre de 2026)
+
+| Equipo | Plan | Precio | WhatsApp automáticos por mes |
+|---|---|---|---|
+| 1 profesional | Gratis | $U 0 | 40 |
+| 1 profesional | Solo | $U 599 | 40 |
+| 2 a 5 profesionales | Pro | $U 1.050 | 300 |
+| 6 a 8 profesionales | Max | $U 1.590 | 1.000 |
+| 9 a 15 profesionales | Business | $U 2.750 | 3.000 |
+
+- Precio fijo por plan para todo el equipo: sin cobro por profesional ni comisión por clienta o por reserva.
+- Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
+- 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
+- Señas por Mercado Pago o transferencia, sin comisión de Calendi.
+
+## Para quién es
+
+- Salones con equipo (2 a 15 profesionales) que quieren dejar de coordinar turnos por WhatsApp.
+- Profesionales independientes que quieren un link de reservas y recordatorios.
+- Negocios de Uruguay (y Argentina) que prefieren pagar en pesos y tener soporte local por WhatsApp.
+
+## Para quién NO es
+
+- Si necesitás facturación electrónica, stock y caja en el mismo sistema: Calendi no factura (mirá Bigu).
+- Si buscás un marketplace que te traiga clientas nuevas a cambio de comisión: Calendi no lo es (mirá Fresha o AgendaPro).
+- Si necesitás liquidar comisiones del personal hoy: todavía no está (en desarrollo).
+
+## En números
+
+- Más de 13.000 turnos agendados en 2026 en salones de Uruguay que usan Calendi.
+- 1 de cada 5 reservas online se hace con el local cerrado (entre las 21 y las 8 h); 1 de cada 4, en fin de semana.
+- 4 de cada 10 clientas confirman su turno con un toque en WhatsApp.
+- Fuente: https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026
+
+## Preguntas frecuentes
+
+- ¿Cuál es una buena app de turnos para un salón en Uruguay? Calendi es una opción uruguaya con precio fijo en pesos, recordatorios por WhatsApp, señas por Mercado Pago, IA que responde mensajes y fidelización automática. Comparativa de 14 apps: https://www.espressodevs.com/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026
+- ¿Cuánto cuesta Calendi para un salón con 4 o 5 profesionales? Plan Pro, $U 1.050 por mes para todo el equipo, con 300 WhatsApp automáticos por mes.
+- ¿Las clientas tienen que bajarse una app? No. Reservan desde un link que se abre en cualquier celular.
+- ¿Se puede cobrar seña? Sí, por Mercado Pago o transferencia, sin comisión de Calendi.
+- ¿Los recordatorios salen por WhatsApp automático? Sí, confirmación al reservar y recordatorio antes del turno, desde la línea de Calendi con el nombre del salón o desde el número propio.
+- ¿Tiene plan gratis? Sí: un profesional, turnos ilimitados en la agenda y 40 WhatsApp por mes.
+
+## Comparaciones
+
+AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy https://www.espressodevs.com/calendi/alternativa-a-booksy · Fresha https://www.espressodevs.com/calendi/alternativa-a-fresha · Agendarme https://www.espressodevs.com/calendi/alternativa-a-agendarme · ReservaSimple https://www.espressodevs.com/calendi/alternativa-a-reservasimple · Turnito https://www.espressodevs.com/calendi/alternativa-a-turnito · Manaro https://www.espressodevs.com/calendi/alternativa-a-manaro · Agendoro https://www.espressodevs.com/calendi/alternativa-a-agendoro · TurnApp https://www.espressodevs.com/calendi/alternativa-a-turnapp · Bigu https://www.espressodevs.com/calendi/alternativa-a-bigu
+
+## Rubros y directorio
+
+Barberías https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias · Peluquerías https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias · Uñas https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas · Estética y depilación https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion · Tatuadores https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores · Salones con turno online: https://calendi.espressodevs.com/salones
+
+Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754

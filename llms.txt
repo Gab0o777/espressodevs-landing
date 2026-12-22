@@ -8,7 +8,7 @@ Calendi antes se llamaba turnix: es el mismo producto con otro nombre. La págin
 
 ## calendi
 
-Precio según el equipo (UYU por mes, fijo para todo el equipo del plan): 1 profesional, Gratis o Solo $599; 2-3, Pro $1.050 (300 WhatsApp automáticos/mes); 4-8, Max $1.590 (1.000/mes); 9-15, Business $2.750 (3.000/mes). Asistente con IA desde $999. 30 días de prueba sin tarjeta.
+Precio según el equipo (UYU por mes, fijo para todo el equipo del plan): 1 profesional, Gratis o Solo $599 (40 WhatsApp automáticos/mes); 2-5, Pro $1.050 (300/mes); 6-8, Max $1.590 (1.000/mes); 9-15, Business $2.750 (3.000/mes). Asistente con IA desde $999. 30 días de prueba sin tarjeta.
 
 calendi (https://www.espressodevs.com/calendi/) es la plataforma de gestión de turnos de espressodevs pensada para peluquerías, barberías, tatuadores, veterinarias, centros de estética y negocios de servicios en Uruguay y la región.
 
@@ -27,9 +27,9 @@ Funcionalidades principales:
 - Soporte gratis de 7 a 21 h todos los días, en todos los planes
 
 Planes (precios en pesos uruguayos, UYU/mes):
-- Free: $0 — agenda con turnos ilimitados, link de reservas online (hasta 30 reservas por mes desde el link), sincronización de calendario y tablero kanban
-- Solo: $599/mes — para profesionales independientes: recordatorios y confirmaciones por email, recordatorios manuales por WhatsApp, cobros con Mercado Pago sin comisión, CRM con historial, perfil con link de reservas y confirmación automática o manual
-- Pro: $1.050/mes — hasta 3 profesionales, servicios ilimitados, 300 mensajes de WhatsApp por mes para recordatorios, confirmaciones y reagendas
+- Free: $0 — agenda con turnos ilimitados, 40 WhatsApp automáticos por mes, link de reservas online (hasta 30 reservas por mes desde el link), sincronización de calendario y tablero kanban
+- Solo: $599/mes — para profesionales independientes: recordatorios y confirmaciones por email y 40 WhatsApp automáticos por mes, cobros con Mercado Pago sin comisión, CRM con historial, perfil con link de reservas y confirmación automática o manual
+- Pro: $1.050/mes — hasta 5 profesionales, servicios ilimitados, 300 mensajes de WhatsApp por mes para recordatorios, confirmaciones y reagendas
 - Max: $1.590/mes — hasta 8 profesionales, 1.000 mensajes de WhatsApp por mes, difusiones por WhatsApp y email, número de WhatsApp propio, estadísticas completas y asistente de recomendaciones
 - Solo + IA: $999/mes — plan Solo con una IA que responde los mensajes de los clientes
 - Pro + IA: $1.799/mes — plan Pro con una IA que responde los mensajes de los clientes
