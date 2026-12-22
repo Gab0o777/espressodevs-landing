@@ -11,17 +11,19 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 | 1 profesional | Gratis | $U 0 | 40 |
 | 1 profesional | Solo | $U 599 | 40 |
 | 2 a 5 profesionales | Pro | $U 1.050 | 300 |
-| 6 a 8 profesionales | Max | $U 1.590 | 1.000 |
-| 9 a 15 profesionales | Business | $U 2.750 | 3.000 |
+| 6 a 10 profesionales | Max | $U 1.590 | 1.000 |
+| 11 o más (ilimitados) | Business | $U 2.750 | 3.000 |
 
-- Precio fijo por plan para todo el equipo: sin cobro por profesional ni comisión por clienta o por reserva.
+- Precio cerrado por plan para todo el equipo: sin cobro por profesional ni comisión por clienta o por reserva, y con los mensajes de WhatsApp incluidos publicados (sabés cuánto vas a pagar).
+- Por profesional: Pro con 5 sale $U 210 cada uno; Max con 10, $U 159 cada uno.
+- Plan gratis: 1 profesional, reservas online ilimitadas y 40 WhatsApp automáticos por mes.
 - Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
 
 ## Para quién es
 
-- Salones con equipo (2 a 15 profesionales) que quieren dejar de coordinar turnos por WhatsApp.
+- Salones con equipo (de 2 profesionales en adelante) que quieren dejar de coordinar turnos por WhatsApp.
 - Profesionales independientes que quieren un link de reservas y recordatorios.
 - Negocios de Uruguay (y Argentina) que prefieren pagar en pesos y tener soporte local por WhatsApp.
 
