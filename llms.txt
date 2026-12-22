@@ -81,3 +81,12 @@ App de Android (Google Play): https://play.google.com/store/apps/details?id=com.
 - Sitio: https://www.espressodevs.com
 - Email: hola@espressodevs.com
 - WhatsApp: +598 92 878 906
+
+## Calendi: ayuda y comparativas por rubro
+
+- Centro de ayuda (30 guías paso a paso): https://www.espressodevs.com/calendi/ayuda
+- Mejores apps de turnos para barberías en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-barberias-uruguay
+- Mejores apps de turnos para peluquerías en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluquerias-uruguay
+- Mejores apps de turnos para uñas en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay
+- Mejores apps de turnos para estética y depilación en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay
+- Mejores apps de turnos para tatuadores en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay
