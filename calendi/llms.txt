@@ -18,7 +18,6 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
-- Si un salón se pasa de los mensajes de su plan: la primera vez, Calendi le regala hasta un 40 % más ese mes, sin cortar nada; si se vuelve a pasar, pasa al plan siguiente.
 
 ## Para quién es
 
