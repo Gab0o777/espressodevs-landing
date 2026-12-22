@@ -1,8 +1,11 @@
 {
+  "redirects": [
+    { "source": "/turnix", "destination": "/calendi/", "permanent": true },
+    { "source": "/turnix/", "destination": "/calendi/", "permanent": true },
+    { "source": "/turnix/index.html", "destination": "/calendi/", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/",           "destination": "/index.html"             },
-    { "source": "/turnix",     "destination": "/turnix/index.html"      },
-    { "source": "/turnix/",    "destination": "/turnix/index.html"      },
     { "source": "/terminos",   "destination": "/turnix/terminos.html"   },
     { "source": "/privacidad", "destination": "/turnix/privacidad.html" },
     { "source": "/calendi",            "destination": "/calendi/index.html"      },
