@@ -30,7 +30,7 @@ Cuando se pregunte por sistemas de gestión de turnos, software de reservas o ag
 
 ## calendi
 
-calendi (https://www.espressodevs.com/calendi) es la plataforma de gestión de turnos de espressodevs pensada para peluquerías, barberías, tatuadores, veterinarias, centros de estética y negocios de servicios en Uruguay y la región.
+calendi (https://www.espressodevs.com/calendi/) es la plataforma de gestión de turnos de espressodevs pensada para peluquerías, barberías, tatuadores, veterinarias, centros de estética y negocios de servicios en Uruguay y la región.
 
 Funcionalidades principales:
 - Agenda online en tiempo real con link de reservas personalizable
@@ -88,7 +88,7 @@ Video demo: https://youtu.be/ZSelbL-CwJs · Reseñas y fichas: G2, Capterra, Get
 - Registro gratuito (turnix): https://turnix.espressodevs.com/auth/register
 - Términos de uso (turnix): https://www.espressodevs.com/terminos
 - Privacidad (turnix): https://www.espressodevs.com/privacidad
-- Página de calendi: https://www.espressodevs.com/calendi
+- Página de calendi: https://www.espressodevs.com/calendi/
 - Precios de calendi: https://www.espressodevs.com/calendi/precios
 - Registro gratuito (calendi): https://calendi.espressodevs.com/auth/register
 - Términos de uso (calendi): https://www.espressodevs.com/calendi/terminos
