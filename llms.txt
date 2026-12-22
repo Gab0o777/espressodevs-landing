@@ -81,7 +81,7 @@ Guías y herramientas gratis:
 - Ranking: las mejores apps de turnos en Uruguay (2026), 14 opciones con precios: https://www.espressodevs.com/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026
 - Herramientas gratis para salones (recordatorios, ausencias, política de cancelación, cumpleaños, lista de precios con QR): https://www.espressodevs.com/calendi/herramientas
 - Caso de éxito Beauty Carrasco: https://www.espressodevs.com/calendi/blog/caso-de-exito-beauty-carrasco
-- Datos: qué nos enseñaron 12.786 turnos en salones de Uruguay en 2026 (días y horas pico, reservas con el local cerrado, confirmación por WhatsApp, servicios más pedidos): https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026
+- Datos: qué nos enseñaron más de 12.000 turnos en salones de Uruguay en 2026 (días y horas pico, reservas con el local cerrado, confirmación por WhatsApp, servicios más pedidos): https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026
 
 App de Android (Google Play): https://play.google.com/store/apps/details?id=com.turnix.app · Video demo: https://youtu.be/NWTh215P3e4 · Reseñas y fichas: G2, Capterra, GetApp y Software Advice (Calendi, de EspressoDevs).
 
