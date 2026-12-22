@@ -25,6 +25,8 @@
     { "source": "/calendi/alternativa-a-agendoro", "destination": "/calendi/alternativas/alternativa-a-agendoro.html" },
     { "source": "/calendi/alternativa-a-turnapp", "destination": "/calendi/alternativas/alternativa-a-turnapp.html" },
     { "source": "/calendi/alternativa-a-bigu", "destination": "/calendi/alternativas/alternativa-a-bigu.html" },
+    { "source": "/calendi/alternativa-a-agendarme", "destination": "/calendi/alternativas/alternativa-a-agendarme.html" },
+    { "source": "/calendi/alternativa-a-reservasimple", "destination": "/calendi/alternativas/alternativa-a-reservasimple.html" },
     { "source": "/calendi/en",  "destination": "/calendi/en/index.html" },
     { "source": "/calendi/en/", "destination": "/calendi/en/index.html" },
     { "source": "/calendi/herramientas", "destination": "/calendi/herramientas.html" },
