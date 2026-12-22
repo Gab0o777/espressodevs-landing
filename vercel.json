@@ -32,6 +32,9 @@
     { "source": "/calendi/herramientas", "destination": "/calendi/herramientas.html" },
     { "source": "/calendi/terminos",   "destination": "/calendi/terminos.html"   },
     { "source": "/calendi/privacidad", "destination": "/calendi/privacidad.html" },
+    { "source": "/calendi/ayuda",       "destination": "/calendi/ayuda/index.html" },
+    { "source": "/calendi/ayuda/",       "destination": "/calendi/ayuda/index.html" },
+    { "source": "/calendi/ayuda/:slug",       "destination": "/calendi/ayuda/:slug.html" },
     { "source": "/calendi/blog",       "destination": "/calendi/blog/index.html" },
     { "source": "/calendi/blog/",      "destination": "/calendi/blog/index.html" },
     { "source": "/calendi/blog/:slug", "destination": "/calendi/blog/:slug.html" }

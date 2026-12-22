@@ -58,4 +58,46 @@ AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy
 
 Barberías https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias · Peluquerías https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias · Uñas https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas · Estética y depilación https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion · Tatuadores https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores · Salones con turno online: https://calendi.espressodevs.com/salones
 
+## Centro de ayuda
+
+Guías paso a paso: https://www.espressodevs.com/calendi/ayuda
+- ¿Cómo empiezo a usar Calendi? https://www.espressodevs.com/calendi/ayuda/como-empiezo-a-usar-calendi
+- ¿Cómo cargo mis servicios y precios? https://www.espressodevs.com/calendi/ayuda/como-cargo-mis-servicios-y-precios
+- ¿Cómo agrego a las profesionales de mi equipo? https://www.espressodevs.com/calendi/ayuda/como-agrego-a-mi-equipo
+- ¿Cómo configuro los horarios de atención? https://www.espressodevs.com/calendi/ayuda/como-configuro-los-horarios-de-atencion
+- ¿Cómo bloqueo un día, un feriado o mis vacaciones? https://www.espressodevs.com/calendi/ayuda/como-bloqueo-un-dia-o-me-tomo-vacaciones
+- ¿Cómo comparto mi link de reservas? https://www.espressodevs.com/calendi/ayuda/como-comparto-mi-link-de-reservas
+- ¿Cómo pongo el link de reservas en Instagram? https://www.espressodevs.com/calendi/ayuda/como-pongo-el-link-de-reservas-en-instagram
+- ¿Cómo pongo el botón «Reservar» en mi perfil de Google? https://www.espressodevs.com/calendi/ayuda/como-pongo-el-boton-reservar-en-google
+- ¿Cómo hago un cartel con QR para que reserven desde la vidriera? https://www.espressodevs.com/calendi/ayuda/como-armo-el-cartel-con-qr-para-la-vidriera
+- ¿Cómo configuro cuánto antes pueden cancelar o reagendar? https://www.espressodevs.com/calendi/ayuda/como-configuro-reglas-de-cancelacion
+- ¿Cómo le pregunto algo a la clienta cuando reserva? https://www.espressodevs.com/calendi/ayuda/como-agrego-preguntas-al-reservar
+- ¿Cómo cobro seña con Mercado Pago? https://www.espressodevs.com/calendi/ayuda/como-cobro-sena-con-mercado-pago
+- ¿Puedo pedir la seña por transferencia bancaria? https://www.espressodevs.com/calendi/ayuda/como-cobro-sena-por-transferencia
+- ¿Cómo funcionan los recordatorios por WhatsApp? https://www.espressodevs.com/calendi/ayuda/como-funcionan-los-recordatorios-por-whatsapp
+- ¿Cómo confirman las clientas su turno? https://www.espressodevs.com/calendi/ayuda/como-confirman-las-clientas-su-turno
+- ¿Qué hace el asistente con IA en WhatsApp? https://www.espressodevs.com/calendi/ayuda/como-activo-el-asistente-con-ia-en-whatsapp
+- ¿Puedo mandar los recordatorios por email? https://www.espressodevs.com/calendi/ayuda/como-activo-los-recordatorios-por-email
+- ¿Cómo cargo un turno a mano? https://www.espressodevs.com/calendi/ayuda/como-cargo-un-turno-a-mano
+- ¿Cómo paso mi agenda de papel a Calendi? https://www.espressodevs.com/calendi/ayuda/como-paso-mi-agenda-de-papel-a-calendi
+- ¿Cómo importo mis clientas desde el celular o Excel? https://www.espressodevs.com/calendi/ayuda/como-importo-mis-clientas
+- ¿Cómo le mando un saludo de cumpleaños con descuento a mis clientas? https://www.espressodevs.com/calendi/ayuda/como-activo-el-saludo-de-cumpleanos
+- ¿Cómo funciona la tarjeta de sellos? https://www.espressodevs.com/calendi/ayuda/como-funciona-la-tarjeta-de-sellos
+- ¿Cómo aviso a las clientas que les toca volver? https://www.espressodevs.com/calendi/ayuda/como-aviso-a-las-clientas-que-les-toca-volver
+- ¿Cómo mando una promoción a todas mis clientas? https://www.espressodevs.com/calendi/ayuda/como-mando-una-difusion-por-whatsapp
+- ¿Cómo muestro mis reseñas de Google en mi página de reservas? https://www.espressodevs.com/calendi/ayuda/como-muestro-mis-resenas-de-google
+- ¿Puedo ver los turnos en Google Calendar? https://www.espressodevs.com/calendi/ayuda/como-sincronizo-con-google-calendar
+- ¿Puedo tener varias sucursales? https://www.espressodevs.com/calendi/ayuda/como-configuro-varias-sucursales
+- ¿Hay app de Calendi para el celular? https://www.espressodevs.com/calendi/ayuda/como-instalo-la-app-de-calendi
+- ¿Cómo cambio de plan o paso al pago anual? https://www.espressodevs.com/calendi/ayuda/como-cambio-de-plan-o-pago-anual
+- ¿Cómo cancelo mi suscripción? https://www.espressodevs.com/calendi/ayuda/como-cancelo-mi-suscripcion
+
+## Mejores apps de turnos por rubro (Uruguay, 2026)
+
+- Para barberías: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-barberias-uruguay
+- Para peluquerías: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluquerias-uruguay
+- Para uñas: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay
+- Para estética y depilación: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay
+- Para tatuadores: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay
+
 Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
