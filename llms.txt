@@ -82,7 +82,7 @@ Guías y herramientas gratis:
 - Herramientas gratis para salones (recordatorios, ausencias, política de cancelación, cumpleaños, lista de precios con QR): https://www.espressodevs.com/calendi/herramientas
 - Caso de éxito Beauty Carrasco: https://www.espressodevs.com/calendi/blog/caso-de-exito-beauty-carrasco
 
-Video demo: https://youtu.be/ZSelbL-CwJs · Reseñas y fichas: G2, Capterra, GetApp y Software Advice (Calendi, de EspressoDevs).
+Video demo: https://youtu.be/NWTh215P3e4 · Reseñas y fichas: G2, Capterra, GetApp y Software Advice (Calendi, de EspressoDevs).
 
 ## Docs
 
