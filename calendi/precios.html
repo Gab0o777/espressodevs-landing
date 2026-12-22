@@ -147,7 +147,7 @@
       "name": "¿Cuánto cuesta Calendi para un salón con 4 o 5 profesionales?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Con hasta 5 profesionales alcanza el plan Pro: $U 1.050 por mes para todo el equipo, con 300 mensajes de WhatsApp automáticos por mes. Con 6 a 10 profesionales, Max a $U 1.590 (1.000 mensajes); con más de 10, Business a $U 2.750 con profesionales ilimitados. Precio cerrado: sin cobro por profesional, sabés cuántos mensajes incluye y no hay sorpresas a fin de mes. 30 días de prueba."
+        "text": "Con hasta 5 profesionales alcanza el plan Pro: $U 1.050 por mes para todo el equipo, con 300 mensajes de WhatsApp automáticos por mes. Con 6 a 10 profesionales, Max a $U 1.590 (1.000 mensajes); con más de 10, Business a $U 2.750 con profesionales ilimitados. Precio cerrado: sin cobro por profesional, sabés cuántos mensajes incluye y no hay sorpresas a fin de mes. Pagando anual tenés 2 meses gratis (Pro sale $U 875 por mes). 30 días de prueba."
       }
     },
     {
@@ -1655,7 +1655,12 @@
             Con IA
           </button>
         </div>
+        <div class="ai-toggle" id="cycleToggle" role="group" aria-label="Pago mensual o anual" style="margin-left:10px">
+          <button type="button" class="ai-btn is-active" data-cycle="monthly" aria-pressed="true">Mensual</button>
+          <button type="button" class="ai-btn" data-cycle="yearly" aria-pressed="false">Anual · 2 meses gratis</button>
+        </div>
       </div>
+      <p class="ai-explainer js-annual-note" hidden>Pagando anual abonás 10 meses una vez por año: 2 meses gratis. Precios por mes equivalentes.</p>
       <p class="ai-explainer ia-only">Con IA, una inteligencia artificial contesta los mensajes de tus clientes por vos mientras atendés. <a href="/calendi/blog/ia-whatsapp-meta-vs-ia-calendi">¿En qué se diferencia de la IA de WhatsApp?</a></p>
 
       <div class="pricing-grid">
@@ -1798,7 +1803,7 @@
             <tr><td style="padding:12px 14px;border-top:1px solid #EEE">6 a 10</td><td style="padding:12px 14px;border-top:1px solid #EEE">Max</td><td style="padding:12px 14px;border-top:1px solid #EEE">$U 1.590</td><td style="padding:12px 14px;border-top:1px solid #EEE">1.000 mensajes por mes</td><td style="padding:12px 14px;border-top:1px solid #EEE">$U 159 con 10</td></tr>
             <tr><td style="padding:12px 14px;border-top:1px solid #EEE">11 o más</td><td style="padding:12px 14px;border-top:1px solid #EEE">Business</td><td style="padding:12px 14px;border-top:1px solid #EEE">$U 2.750</td><td style="padding:12px 14px;border-top:1px solid #EEE">3.000 mensajes por mes</td><td style="padding:12px 14px;border-top:1px solid #EEE">cada vez menos</td></tr>
           </tbody></table></div>
-          <p style="font-size:14px;color:#5A5A78;margin-top:12px"><strong>Precio cerrado:</strong> pagás lo mismo todos los meses, sin cobro por profesional ni comisión por reserva, y cada plan dice cuántos mensajes de WhatsApp incluye. Sin sorpresas a fin de mes.</p>
+          <p style="font-size:14px;color:#5A5A78;margin-top:12px"><strong>Precio cerrado:</strong> pagás lo mismo todos los meses, sin cobro por profesional ni comisión por reserva, y cada plan dice cuántos mensajes de WhatsApp incluye. Sin sorpresas a fin de mes. <strong>Pagando anual, 2 meses gratis:</strong> Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.</p>
         <p style="font-size:14px;color:#5A5A78;margin-top:10px;text-align:center">Asistente con IA que contesta los mensajes de tus clientas: desde $U 999 por mes. Todos los planes pagos tienen 30 días de prueba, sin tarjeta.</p>
       </div>
 
@@ -1985,7 +1990,15 @@
         CLP: { solo: '14.999', pro: '25.999', max: '60.999', soloia: '24.999', proia: '43.999', maxia: '85.999',  business: '73.999' },
         PEN: { solo: '59',     pro: '99',     max: '219',    soloia: '89',     proia: '159',    maxia: '309',     business: '259' }
       };
-      var state = { currency: 'UYU', ai: false };
+      var state = { currency: 'UYU', ai: false, yearly: false };
+      var cycleButtons = document.querySelectorAll('#cycleToggle .ai-btn');
+      var annualNote = document.querySelector('.js-annual-note');
+      // Anual: 10 meses por año, mostrado como precio por mes.
+      function cyc(v) {
+        if (!state.yearly) return v;
+        var n = Math.round(parseInt(String(v).replace(/\./g, ''), 10) * 10 / 12);
+        return n.toLocaleString('es-UY');
+      }
       var aiWrap = document.getElementById('aiToggle');
       if (!aiWrap) return;
       var note = document.getElementById('pricing-fx-note');
@@ -1998,10 +2011,16 @@
       function render() {
         var p = PRICES[state.currency];
         setText('.js-currency', state.currency);
-        setText('.js-price-solo', state.ai ? p.soloia : p.solo);
-        setText('.js-price-pro', state.ai ? p.proia : p.pro);
-        setText('.js-price-max', state.ai ? p.maxia : p.max);
-        setText('.js-price-business', p.business);
+        setText('.js-price-solo', cyc(state.ai ? p.soloia : p.solo));
+        setText('.js-price-pro', cyc(state.ai ? p.proia : p.pro));
+        setText('.js-price-max', cyc(state.ai ? p.maxia : p.max));
+        setText('.js-price-business', cyc(p.business));
+        cycleButtons.forEach(function (b) {
+          var on = (b.dataset.cycle === 'yearly') === state.yearly;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if (annualNote) annualNote.hidden = !state.yearly;
         document.body.classList.toggle('ia-on', state.ai);
         aiButtons.forEach(function (b) {
           var on = (b.dataset.ai === 'on') === state.ai;
@@ -2018,6 +2037,9 @@
       if (window.calendiCountry && PRICES[window.calendiCountry.currency]) state.currency = window.calendiCountry.currency;
       aiButtons.forEach(function (b) {
         b.addEventListener('click', function () { state.ai = b.dataset.ai === 'on'; render(); });
+      });
+      cycleButtons.forEach(function (b) {
+        b.addEventListener('click', function () { state.yearly = b.dataset.cycle === 'yearly'; render(); });
       });
       render();
     })();

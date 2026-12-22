@@ -35,6 +35,7 @@ Planes (precios en pesos uruguayos, UYU/mes):
 - Pro + IA: $1.799/mes — plan Pro con una IA que responde los mensajes de los clientes
 - Max + IA: $3.490/mes — plan Max con una IA que responde los mensajes de los clientes
 - Business: $2.750/mes — profesionales ilimitados, 3.000 mensajes de WhatsApp por mes, fidelización con cupón de cumpleaños y soporte prioritario
+- Pago anual: 2 meses gratis (Solo $499, Pro $875, Max $1.325 y Business $2.292 por mes pagando el año).
 
 Los planes pagos incluyen 30 días de prueba gratis, sin tarjeta de crédito.
 
