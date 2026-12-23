@@ -1,4 +1,5 @@
 {
+  "ignoreCommand": "bash vercel-ignore.sh",
   "redirects": [
     { "source": "/turnix", "destination": "/calendi/", "permanent": true },
     { "source": "/turnix/", "destination": "/calendi/", "permanent": true },
