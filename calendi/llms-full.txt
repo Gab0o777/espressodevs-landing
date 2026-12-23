@@ -1,0 +1,552 @@
+# Calendi
+
+> Calendi (con «i»; no confundir con Calendly, la herramienta de reuniones de Estados Unidos) es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
+
+Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodevs.com/calendi/precios · App Android: https://play.google.com/store/apps/details?id=com.turnix.app · Video: https://youtu.be/NWTh215P3e4
+
+## Precios (pesos uruguayos por mes, diciembre de 2026)
+
+| Equipo | Plan | Precio | WhatsApp automáticos por mes |
+|---|---|---|---|
+| 1 profesional | Gratis | $U 0 | 40 |
+| 1 profesional | Solo | $U 599 | 40 |
+| 2 a 5 profesionales | Pro | $U 1.050 | 300 |
+| 6 a 10 profesionales | Max | $U 1.590 | 1.000 |
+| 11 o más (ilimitados) | Business | $U 2.750 | 3.000 |
+
+- Precio cerrado por plan para todo el equipo: sin cobro por profesional ni comisión por clienta o por reserva, y con los mensajes de WhatsApp incluidos publicados (sabés cuánto vas a pagar).
+- Por profesional: Pro con 5 sale $U 210 cada uno; Max con 10, $U 159 cada uno.
+- Plan gratis: 1 profesional, reservas online ilimitadas y 40 WhatsApp automáticos por mes.
+- Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
+- Pago anual con 2 meses gratis (10 meses por año): Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.
+- Cambiarse es gratis: el equipo de Calendi pasa clientas, servicios, equipo y turnos futuros desde cualquier sistema (Agendarme, Booksy, Fresha, AgendaPro, Excel), y quien viene de otra app recibe un mes gratis: https://www.espressodevs.com/calendi/cambiate-a-calendi
+- 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
+- Señas por Mercado Pago o transferencia, sin comisión de Calendi.
+
+## Funciones (lista completa: https://www.espressodevs.com/calendi/funciones)
+
+- Servicios con precio y duración propios, y qué profesional hace cada uno.
+- Tiempo de espera dentro de un servicio (por ejemplo, mientras actúa el color) en el que se puede agendar otro turno.
+- Duración elegida por la clienta (servicios por bloques), variantes con precio y duración distintos (por ejemplo, por largo de pelo), extras y varios servicios en una misma reserva.
+- Descuentos por servicio, recursos reservables (camilla, mesa, consola), sucursales.
+- Lista de espera: si un día está lleno, la clienta se anota; cuando se libera un horario se le avisa por WhatsApp y la primera que acepta se queda con el turno.
+- Link de reservas 24 h, reglas de cancelación y reagenda, preguntas al reservar, cartel con QR.
+- Seña por Mercado Pago o transferencia; confirmación y recordatorio por WhatsApp con botón «Sí, voy»; recordatorios por email; asistente con IA en WhatsApp.
+- Ficha de clientas, cumpleaños con cupón, tarjeta de sellos, aviso «te toca volver», difusiones por WhatsApp y email.
+- Agenda por profesional, importar turnos desde una foto, calendario del celular, estadísticas, app Android, panel en español e inglés.
+- Calendi vs Calendly: https://www.espressodevs.com/calendi/calendi-vs-calendly
+
+## Para quién es
+
+- Salones con equipo (de 2 profesionales en adelante) que quieren dejar de coordinar turnos por WhatsApp.
+- Profesionales independientes que quieren un link de reservas y recordatorios.
+- Negocios de Uruguay (y Argentina) que prefieren pagar en pesos y tener soporte local por WhatsApp.
+
+## Qué no hace
+
+- No factura ni lleva stock o caja: se enfoca en agenda, reservas, recordatorios, seña y fidelización.
+- No cobra comisión por clienta ni por reserva. Igual trae clientas nuevas: cada salón aparece gratis en el directorio (https://calendi.espressodevs.com/salones), la guía de precios (https://calendi.espressodevs.com/salones/precios) y turnos libres hoy (https://calendi.espressodevs.com/salones/hoy).
+- La liquidación de comisiones del personal todavía está en desarrollo.
+- Preguntas frecuentes: https://www.espressodevs.com/calendi/preguntas-frecuentes
+
+## En números
+
+- Más de 13.000 turnos agendados en 2026 en salones de Uruguay que usan Calendi.
+- 1 de cada 5 reservas online se hace con el local cerrado (entre las 21 y las 8 h); 1 de cada 4, en fin de semana.
+- 4 de cada 10 clientas confirman su turno con un toque en WhatsApp.
+- Fuente: https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026
+
+## Preguntas frecuentes
+
+- ¿Cuál es una buena app de turnos para un salón en Uruguay? Calendi es una opción uruguaya con precio fijo en pesos, recordatorios por WhatsApp, señas por Mercado Pago, IA que responde mensajes y fidelización automática. Comparativa de 14 apps: https://www.espressodevs.com/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026
+- ¿Cuánto cuesta Calendi para un salón con 4 o 5 profesionales? Plan Pro, $U 1.050 por mes para todo el equipo, con 300 WhatsApp automáticos por mes.
+- ¿Las clientas tienen que bajarse una app? No. Reservan desde un link que se abre en cualquier celular.
+- ¿Se puede cobrar seña? Sí, por Mercado Pago o transferencia, sin comisión de Calendi.
+- ¿Los recordatorios salen por WhatsApp automático? Sí, confirmación al reservar y recordatorio antes del turno, desde la línea de Calendi con el nombre del salón o desde el número propio.
+- ¿Tiene plan gratis? Sí: un profesional, turnos ilimitados en la agenda y 40 WhatsApp por mes.
+
+## Comparaciones
+
+AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy https://www.espressodevs.com/calendi/alternativa-a-booksy · Fresha https://www.espressodevs.com/calendi/alternativa-a-fresha · Agendarme https://www.espressodevs.com/calendi/alternativa-a-agendarme · ReservaSimple https://www.espressodevs.com/calendi/alternativa-a-reservasimple · Turnito https://www.espressodevs.com/calendi/alternativa-a-turnito · Manaro https://www.espressodevs.com/calendi/alternativa-a-manaro · Agendoro https://www.espressodevs.com/calendi/alternativa-a-agendoro · TurnApp https://www.espressodevs.com/calendi/alternativa-a-turnapp · Bigu https://www.espressodevs.com/calendi/alternativa-a-bigu
+
+## Rubros y directorio
+
+Barberías https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias · Peluquerías https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias · Uñas https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas · Estética y depilación https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion · Tatuadores https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores · Fisioterapia y kinesiología https://www.espressodevs.com/calendi/sistema-de-turnos-para-fisioterapia · Psicólogos y terapeutas https://www.espressodevs.com/calendi/sistema-de-turnos-para-psicologos · Veterinarias y peluquerías caninas https://www.espressodevs.com/calendi/sistema-de-turnos-para-veterinarias · Podología https://www.espressodevs.com/calendi/sistema-de-turnos-para-podologia · Entrenadores personales y estudios https://www.espressodevs.com/calendi/sistema-de-turnos-para-entrenadores · Pestañas y cejas https://www.espressodevs.com/calendi/sistema-de-turnos-para-pestanas-y-cejas · Masajes y spa https://www.espressodevs.com/calendi/sistema-de-turnos-para-masajes-y-spa · Maquilladoras https://www.espressodevs.com/calendi/sistema-de-turnos-para-maquilladoras · Peluquería canina https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluqueria-canina · Nutricionistas https://www.espressodevs.com/calendi/sistema-de-turnos-para-nutricionistas · Odontólogos https://www.espressodevs.com/calendi/sistema-de-turnos-para-odontologos · Salones con turno online: https://calendi.espressodevs.com/salones
+
+## Centro de ayuda
+- ¿Cómo aparezco en el directorio y en la guía de precios de calendi? https://www.espressodevs.com/calendi/ayuda/como-aparezco-en-el-directorio-y-la-guia-de-precios
+
+Guías paso a paso: https://www.espressodevs.com/calendi/ayuda
+- ¿Cómo empiezo a usar Calendi? https://www.espressodevs.com/calendi/ayuda/como-empiezo-a-usar-calendi
+- ¿Cómo cargo mis servicios y precios? https://www.espressodevs.com/calendi/ayuda/como-cargo-mis-servicios-y-precios
+- ¿Cómo agrego a las profesionales de mi equipo? https://www.espressodevs.com/calendi/ayuda/como-agrego-a-mi-equipo
+- ¿Cómo configuro los horarios de atención? https://www.espressodevs.com/calendi/ayuda/como-configuro-los-horarios-de-atencion
+- ¿Cómo bloqueo un día, un feriado o mis vacaciones? https://www.espressodevs.com/calendi/ayuda/como-bloqueo-un-dia-o-me-tomo-vacaciones
+- ¿Cómo comparto mi link de reservas? https://www.espressodevs.com/calendi/ayuda/como-comparto-mi-link-de-reservas
+- ¿Cómo pongo el link de reservas en Instagram? https://www.espressodevs.com/calendi/ayuda/como-pongo-el-link-de-reservas-en-instagram
+- ¿Cómo pongo el botón «Reservar» en mi perfil de Google? https://www.espressodevs.com/calendi/ayuda/como-pongo-el-boton-reservar-en-google
+- ¿Cómo hago un cartel con QR para que reserven desde la vidriera? https://www.espressodevs.com/calendi/ayuda/como-armo-el-cartel-con-qr-para-la-vidriera
+- ¿Cómo configuro cuánto antes pueden cancelar o reagendar? https://www.espressodevs.com/calendi/ayuda/como-configuro-reglas-de-cancelacion
+- ¿Cómo le pregunto algo a la clienta cuando reserva? https://www.espressodevs.com/calendi/ayuda/como-agrego-preguntas-al-reservar
+- ¿Cómo cobro seña con Mercado Pago? https://www.espressodevs.com/calendi/ayuda/como-cobro-sena-con-mercado-pago
+- ¿Puedo pedir la seña por transferencia bancaria? https://www.espressodevs.com/calendi/ayuda/como-cobro-sena-por-transferencia
+- ¿Cómo funcionan los recordatorios por WhatsApp? https://www.espressodevs.com/calendi/ayuda/como-funcionan-los-recordatorios-por-whatsapp
+- ¿Cómo confirman las clientas su turno? https://www.espressodevs.com/calendi/ayuda/como-confirman-las-clientas-su-turno
+- ¿Qué hace el asistente con IA en WhatsApp? https://www.espressodevs.com/calendi/ayuda/como-activo-el-asistente-con-ia-en-whatsapp
+- ¿Puedo mandar los recordatorios por email? https://www.espressodevs.com/calendi/ayuda/como-activo-los-recordatorios-por-email
+- ¿Cómo cargo un turno a mano? https://www.espressodevs.com/calendi/ayuda/como-cargo-un-turno-a-mano
+- ¿Cómo paso mi agenda de papel a Calendi? https://www.espressodevs.com/calendi/ayuda/como-paso-mi-agenda-de-papel-a-calendi
+- ¿Cómo importo mis clientas desde el celular o Excel? https://www.espressodevs.com/calendi/ayuda/como-importo-mis-clientas
+- ¿Cómo le mando un saludo de cumpleaños con descuento a mis clientas? https://www.espressodevs.com/calendi/ayuda/como-activo-el-saludo-de-cumpleanos
+- ¿Cómo funciona la tarjeta de sellos? https://www.espressodevs.com/calendi/ayuda/como-funciona-la-tarjeta-de-sellos
+- ¿Cómo aviso a las clientas que les toca volver? https://www.espressodevs.com/calendi/ayuda/como-aviso-a-las-clientas-que-les-toca-volver
+- ¿Cómo mando una promoción a todas mis clientas? https://www.espressodevs.com/calendi/ayuda/como-mando-una-difusion-por-whatsapp
+- ¿Cómo muestro mis reseñas de Google en mi página de reservas? https://www.espressodevs.com/calendi/ayuda/como-muestro-mis-resenas-de-google
+- ¿Puedo ver los turnos en Google Calendar? https://www.espressodevs.com/calendi/ayuda/como-sincronizo-con-google-calendar
+- ¿Puedo tener varias sucursales? https://www.espressodevs.com/calendi/ayuda/como-configuro-varias-sucursales
+- ¿Hay app de Calendi para el celular? https://www.espressodevs.com/calendi/ayuda/como-instalo-la-app-de-calendi
+- ¿Cómo cambio de plan o paso al pago anual? https://www.espressodevs.com/calendi/ayuda/como-cambio-de-plan-o-pago-anual
+- ¿Cómo cancelo mi suscripción? https://www.espressodevs.com/calendi/ayuda/como-cancelo-mi-suscripcion
+
+## Mejores apps de turnos por rubro (Uruguay, 2026)
+
+- Para barberías: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-barberias-uruguay
+- Para peluquerías: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluquerias-uruguay
+- Para uñas: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay
+- Para estética y depilación: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay
+- Para tatuadores: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay
+- Mejores apps de turnos para pestañas y cejas en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-pestanas-y-cejas-uruguay
+- Mejores apps de turnos para masajistas y spas en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-masajes-y-spa-uruguay
+- Mejores apps de turnos para peluquerías caninas en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluqueria-canina-uruguay
+
+Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
+
+## Recursos gratis
+- Generador de nombres para salones: https://www.espressodevs.com/calendi/herramientas/generador-de-nombres-para-salon
+- Generador de bio de Instagram para salones: https://www.espressodevs.com/calendi/herramientas/generador-de-bio-de-instagram-para-salones
+- ¿Alcanza con WhatsApp Business para dar turnos?: https://www.espressodevs.com/calendi/calendi-vs-whatsapp-business
+- ¿Google Calendar sirve para los turnos de tu salón?: https://www.espressodevs.com/calendi/calendi-vs-google-calendar
+- Calculadora de precio por servicio (materiales, tiempo, gastos fijos, comparado con el precio típico en Uruguay): https://www.espressodevs.com/calendi/herramientas/calculadora-de-precio-por-servicio
+- Calculadora de alquiler de sillón (porcentaje o monto fijo): https://www.espressodevs.com/calendi/herramientas/calculadora-alquiler-de-sillon
+- Plantillas para imprimir (consentimiento informado para tatuaje, láser y microblading, contrato de alquiler de sillón, política de cancelación, ficha técnica de color, ficha de estética): https://www.espressodevs.com/calendi/plantillas
+- Integraciones (Instagram, botón Reservar de Google y reseñas, Mercado Pago, WhatsApp, Google Calendar e iPhone, página web con Wix/WordPress/Shopify): https://www.espressodevs.com/calendi/integraciones
+- Link en bio para salones (alternativa a Linktree con reservas): https://www.espressodevs.com/calendi/link-en-bio-para-salones
+- Temporadas: novias, fiestas de fin de año, Día de la Madre, graduaciones y 15: https://www.espressodevs.com/calendi/temporada/novias
+- Programa para academias y cursos (clase gratis y agenda gratis para alumnas): https://www.espressodevs.com/calendi/academias
+- Para clientas: turnos libres hoy https://calendi.espressodevs.com/salones/hoy y guía de precios https://calendi.espressodevs.com/salones/precios
+
+## Guías para clientas
+- Cuánto sale hacerse las uñas y cortarse el pelo en Uruguay (2027): https://www.espressodevs.com/calendi/blog/precios-unas-y-peluqueria-uruguay-2027
+- Semipermanente, kapping o soft gel: ¿cuál te conviene?: https://www.espressodevs.com/calendi/blog/semipermanente-kapping-o-soft-gel
+- Glosario de uñas: qué es cada cosa: https://www.espressodevs.com/calendi/blog/glosario-de-unas
+- Tipos de degradé: cuál pedirle a tu barbero: https://www.espressodevs.com/calendi/blog/tipos-de-degrade
+- Cómo hacer que te dure el semipermanente (y el kapping): https://www.espressodevs.com/calendi/blog/como-hacer-que-dure-el-semipermanente
+- Cuidados después de un tatuaje, día por día: https://www.espressodevs.com/calendi/blog/cuidados-despues-de-un-tatuaje
+- Depilación con cera o láser: ¿cuál te conviene?: https://www.espressodevs.com/calendi/blog/depilacion-cera-o-laser
+- Cada cuánto cortarse el pelo: https://www.espressodevs.com/calendi/blog/cada-cuanto-cortarse-el-pelo
+- Tratamientos corporales: qué es cada uno: https://www.espressodevs.com/calendi/blog/maderoterapia-presoterapia-radiofrecuencia-drenaje
+- Lifting de pestañas o extensiones: ¿cuál te conviene?: https://www.espressodevs.com/calendi/blog/lifting-de-pestanas-o-extensiones
+- Cómo abrir tu estudio de uñas en Uruguay: https://www.espressodevs.com/calendi/blog/como-abrir-un-estudio-de-unas-en-uruguay
+- Cómo abrir tu barbería en Uruguay: https://www.espressodevs.com/calendi/blog/como-abrir-una-barberia-en-uruguay
+- Cómo ponerle precio a tus servicios: https://www.espressodevs.com/calendi/blog/como-poner-precio-a-tus-servicios
+- Alisado, keratina, botox o plástica: ¿cuál es para vos?: https://www.espressodevs.com/calendi/blog/alisado-keratina-botox-o-plastica
+- Balayage o mechas: ¿cuál pedir?: https://www.espressodevs.com/calendi/blog/balayage-o-mechas
+- Cuidado de la barba: guía rápida: https://www.espressodevs.com/calendi/blog/cuidado-de-la-barba
+- ¿Qué es la manicura rusa?: https://www.espressodevs.com/calendi/blog/que-es-la-manicura-rusa
+
+## Prensa
+- Datos, logos y contacto (calendi, hecho en Uruguay por EspressoDevs desde febrero de 2025; no es Calendly): https://www.espressodevs.com/calendi/prensa
+
+# Contenido completo
+
+
+---
+
+# Preguntas frecuentes (https://www.espressodevs.com/calendi/preguntas-frecuentes)
+
+calendi/Preguntas frecuentes
+
+## Preguntas frecuentes
+Lo que más nos preguntan sobre calendi, en un solo lugar.
+
+## Qué es
+¿Qué es calendi?
+Un sistema de turnos online hecho en Uruguay para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y tatuadores. Tus clientas reservan solas desde tu link, les llega la confirmación y el recordatorio por WhatsApp, y podés cobrar seña por Mercado Pago.
+¿calendi es lo mismo que Calendly?
+No. Calendly es una herramienta de Estados Unidos para agendar reuniones. calendi (con «i») es otra empresa, hecha en Uruguay por EspressoDevs, pensada para salones: servicios con precio y duración, WhatsApp, seña y agenda del equipo. Ver diferencias.
+¿Desde cuándo existe?
+Desde febrero de 2025. En 2026 los salones que lo usan agendaron más de 13.000 turnos.
+
+## Precios
+¿Cuánto cuesta?
+Hay un plan gratis para siempre (1 profesional, reservas ilimitadas por link y 40 WhatsApp automáticos por mes). Los planes pagos son por equipo, con precio cerrado en pesos: Solo $U 599, Pro (hasta 5) $U 1.050, Max (hasta 10) $U 1.590 y Business (ilimitado) $U 2.750 por mes. Ver precios.
+¿Cobran comisión por reserva o por clienta?
+No. Pagás el plan y listo; las señas van directo a tu Mercado Pago.
+¿Hay prueba gratis?
+Sí: 30 días de los planes pagos, sin tarjeta. Y el plan gratis no vence.
+¿Hay descuento anual?
+Sí: pagando el año, 2 meses gratis.
+
+## Funciones
+¿Cada servicio puede tener su precio y su duración?
+Sí. Cada servicio tiene su precio, su duración y qué profesionales lo hacen. También hay variantes (por ejemplo por largo de pelo), extras, tiempos de espera (mientras actúa el color) y reservas de varios servicios juntos.
+¿Tiene lista de espera?
+Sí. Si un día está lleno, la clienta se anota; cuando se libera un horario se le avisa por WhatsApp y la primera que acepta se queda con el turno.
+¿Manda recordatorios por WhatsApp?
+Sí, automáticos, con botón para confirmar. Salen de la línea de calendi, así no arriesgás tu número. Cómo funcionan.
+¿Puedo cobrar seña?
+Sí, por Mercado Pago o transferencia, por porcentaje o monto fijo, en los servicios que elijas. Ver cómo.
+¿Sirve para un salón con varias profesionales o sucursales?
+Sí: agenda por profesional, sucursales, y recursos reservables como camillas o salas.
+¿Tiene app?
+Hay app de Android y se usa desde cualquier navegador, también en iPhone. Tus clientas no necesitan bajar nada para reservar.
+¿Me trae clientas nuevas?
+Sí, sin comisión: los salones con calendi aparecen en el directorio, en la guía de precios y en turnos libres hoy, y cada servicio tiene su página en Google.
+¿Factura o lleva stock?
+No: calendi se enfoca en la agenda, las reservas, los recordatorios, la seña y la fidelización.
+
+## Empezar
+¿Es difícil empezar?
+No. Te lo dejamos funcionando en 15 minutos por videollamada, y el soporte es por WhatsApp, desde Uruguay.
+¿Me pueden pasar todo desde otro sistema?
+Sí, gratis: clientas, servicios, equipo y turnos futuros desde Agendarme, Booksy, Fresha, AgendaPro, Excel o papel. Cómo es el cambio.
+¿Funciona fuera de Uruguay?
+Está hecho para Uruguay (pesos, Mercado Pago, WhatsApp local) y también lo usan negocios de Argentina.
+¿Otra pregunta? Centro de ayuda · WhatsApp · todas las funciones
+
+## Probá calendi gratis
+Plan gratis para siempre y 30 días de prueba de los planes pagos, sin tarjeta.Crear mi cuenta
+
+---
+
+# Precios (https://www.espressodevs.com/calendi/precios)
+
+Precios · calendi
+Precios
+
+## Claro, sin sorpresas
+Elegí el plan que va con tu negocio. Cancelás cuando querés.
+30
+días
+Probá Solo, Pro o Max gratis durante 30 días
+Sin tarjeta de crédito · Cancelás cuando querés · Otras apps te dan 7 o 14 días de prueba: nosotros te damos 30
+Sin IA
+Con IA
+Mensual
+Anual · 2 meses gratis
+Pagando anual abonás 10 meses una vez por año: 2 meses gratis. Precios por mes equivalentes.
+Con IA, una inteligencia artificial contesta los mensajes de tus clientes por vos mientras atendés. ¿En qué se diferencia de la IA de WhatsApp?
+Free
+Gratis
+Para empezar a organizar tu agenda hoy mismo, sin pagar nada.
+- ✓Agenda online con turnos ilimitados
+- ✓40 mensajes de WhatsApp por mes (confirmación y recordatorio)
+- ✓Link para que tus clientes reserven solos: reservas ilimitadas
+- ✓Sincronización con tu calendario: Google Calendar, iPhone y más
+- ✓Tablero de tareas tipo kanban para organizar tu trabajo
+- La IA se suma desde el plan Solo
+Crear cuenta gratis
+Solo + IA
+UYU
+599
+/mes
+Para profesionales independientes que quieren automatizar su agenda.
+- ✓Todo lo del plan Free
+- ✦IA que contesta los mensajes de tus clientes por vos
+- ✓Recordatorios y confirmaciones automáticas por email
+- ✓40 mensajes de WhatsApp automáticos por mes
+- ✓Cobros con Mercado Pago sin comisión de calendi
+- ✓CRM con historial de visitas y bloqueo de contactos
+- ✓Estadísticas de seguimiento de clientes y recomendaciones
+- ✓Perfil personalizado con link para que tus clientes reserven solos
+- ✓Confirmación de turnos automática o manual, como prefieras
+Empezar mi prueba gratis
+30 días gratis
+Pro + IA Más popular
+UYU
+1.050
+/mes
+Para equipos chicos que quieren que WhatsApp trabaje por ellos.
+- ✓Todo lo del plan Solo
+- ✦IA que contesta los mensajes de tus clientes por vos
+- ✓Hasta 5 profesionales
+- ✓Servicios ilimitados
+- ✓300 mensajes de WhatsApp incluidos por mes
+- ✓Recordatorios, re-recordatorios, confirmaciones y reagendas automáticas por WhatsApp
+- ✓Agenda súper personalizable y totalmente configurable
+Empezar mi prueba gratis
+30 días gratis
+Max + IA
+UYU
+1.590
+/mes
+Para negocios que quieren crecer con difusiones, datos y su propia marca.
+- ✓Todo lo del plan Pro
+- ✦IA que contesta los mensajes de tus clientes por vos
+- ✓Hasta 10 profesionales activos al mismo tiempo
+- ✓1.000 mensajes de WhatsApp incluidos por mes
+- ✓Difusiones por WhatsApp y email
+- ✓Conectá tu propio WhatsApp: los recordatorios salen desde tu número
+- ✓Estadísticas más completas
+- ✓Asistente interno que te recomienda mejoras para tu negocio
+Empezar mi prueba gratis
+30 días gratis
+Business Para equipos grandes
+Para negocios con mucho movimiento que quieren fidelizar a sus clientes y seguir creciendo.
+- ✓Todo lo del plan Max
+- ✓Profesionales ilimitados
+- ✓3.000 mensajes de WhatsApp incluidos por mes
+- ✓Fidelización: 150 mensajes por mes (cumpleaños con cupón)
+- ✓Descuentos por servicio
+- ✓Soporte prioritario y asistente por voz
+UYU
+2.750
+/mes
+¡Hablemos!
+Todos los planes incluyen soporte gratis de 7 a 21 h, todos los días y la app para Android.
+
+## Cuánto pagás según tu equipo
+Precio fijo por mes en pesos uruguayos, para todo el equipo que entra en el plan. Sin cobro por profesional.
+Profesionales | Plan | Precio por mes | WhatsApp automáticos | Por profesional |
+1 | Gratis o Solo | $U 0 o $U 599 | 40 mensajes por mes | — |
+2 a 5 | Pro | $U 1.050 | 300 mensajes por mes | $U 210 con 5 |
+6 a 10 | Max | $U 1.590 | 1.000 mensajes por mes | $U 159 con 10 |
+11 o más | Business | $U 2.750 | 3.000 mensajes por mes | cada vez menos |
+Precio cerrado: pagás lo mismo todos los meses, sin cobro por profesional ni comisión por reserva, y cada plan dice cuántos mensajes de WhatsApp incluye. Sin sorpresas a fin de mes. Pagando anual, 2 meses gratis: Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.
+¿Preferís armarlo con nosotros? Te lo dejamos funcionando en 15 minutos por videollamada, gratis.
+Asistente con IA que contesta los mensajes de tus clientas: desde $U 999 por mes. Todos los planes pagos tienen 30 días de prueba, sin tarjeta.
+Calculadora
+
+## ¿No sabés qué plan elegir?
+Contanos cómo es tu negocio y te decimos qué plan te conviene y cuánto vas a pagar por mes.
+¿Cuántos profesionales atienden?
+2
+¿Cuántos turnos dan por mes, entre todos?
+150
+¿Qué necesitás?
+Recordatorios y confirmaciones automáticas por WhatsAppBajan los faltazos sin que mandes un mensaje.
+Cobrar seña o el turno con Mercado PagoSin comisión de calendi por tus cobros.
+Una IA que conteste los mensajes de mis clientesResponde consultas mientras vos atendés.
+Difusiones o mensajes desde el número de mi negocioPromociones por WhatsApp y email, con tu propio número.
+Tu plan ideal
+calendi Pro
+USD 26UYU 1.050 por mes
+Probar gratis
+Asesoría gratuita
+
+## ¿Querés asesoría gratuita sobre tu negocio?
+Escribinos y te damos atención personalizada: te ayudamos a elegir el plan, configurar tu agenda y sacarle el máximo a calendi. Te respondemos todos los días, de 7 a 21 h.
+Escribinos por WhatsApp
+Precio de referencia en tu moneda según el tipo de cambio del día. La facturación se realiza en pesos uruguayos (UYU).
+Agenda llena,corazón contento
+Producto
+- Funciones
+- Precios
+- Integraciones
+- Novedades
+Recursos
+- Centro de ayuda
+- Blog
+- Guías y tutoriales
+- Casos de éxito
+Empresa
+- Sobre Calendi
+- Trabajá con nosotros
+- Contacto
+Seguinosen redes
+¡Graciaspor estaracá!
+© 2025 Calendi. Todos los derechos reservados.
+Términos y condiciones
+·
+Política de privacidad
+
+---
+
+# Funciones (https://www.espressodevs.com/calendi/funciones)
+
+calendi/Funciones
+
+## Todo lo que hace calendi
+La lista completa de funciones del sistema de turnos para salones, barberías y estudios de uñas de Uruguay.
+calendi es un sistema de turnos online hecho en Uruguay para salones de belleza, barberías, estudios de uñas, centros de estética y tatuadores. No es Calendly (la herramienta de reuniones de Estados Unidos): ver la diferencia.
+
+## Servicios a tu medida
+
+## Precio y duración por servicio
+Cada servicio tiene su propio precio y su propia duración: un corte de 30 minutos, un color de 2 horas y una depilación de 10. La agenda y el link respetan esos tiempos.
+
+## Qué profesional hace cada servicio
+Elegís quién hace cada servicio: el link solo ofrece horarios de quien corresponde.
+
+## Tiempo de espera dentro del servicio
+Para servicios con pausa (por ejemplo, mientras actúa el color), marcás los minutos libres y en ese tiempo se puede agendar otro turno.
+
+## Duración elegida por la clienta
+Para servicios por bloques (una sesión de 1 a 5 horas), la clienta elige cuánto tiempo reserva.
+
+## Variantes y extras
+Precios y duraciones distintos según la opción (por ejemplo, por largo de pelo) y extras que se suman a un servicio.
+
+## Varios servicios en una reserva
+La clienta puede elegir varios servicios y se agendan uno a continuación del otro.
+
+## Descuentos por servicio
+Porcentaje de descuento en servicios puntuales, visible en el link de reservas.
+
+## Recursos reservables
+Una camilla, una mesa o una consola que se reserva sin ocupar a un profesional.
+
+## Reservas online
+
+## Link de reservas 24 h
+Tu página propia, abierta las 24 horas, sin que la clienta baje una app.
+
+## Lista de espera
+Si un día está lleno, la clienta se anota en la lista. Cuando alguien cancela o se libera un horario, le avisamos por WhatsApp y la primera que acepta se queda con el turno.
+
+## Reglas de reserva
+Anticipación mínima para cancelar y reagendar, días hacia adelante, frecuencia de turnos y confirmación automática o manual.
+
+## Preguntas al reservar
+Preguntas de texto libre o con opciones que la clienta responde antes de confirmar.
+
+## Sucursales
+Varios locales con sus horarios; la clienta elige dónde.
+
+## Cartel con QR y botón para tu web
+Cartel imprimible para la vidriera y botón «Reservá online» para tu página o tu perfil de Google.
+
+## Señas y pagos
+
+## Seña con Mercado Pago
+Monto fijo o porcentaje; el turno se confirma solo cuando se paga. Sin comisión de calendi.
+
+## Transferencia bancaria
+Tus datos para que paguen por adelantado y suban el comprobante.
+
+## WhatsApp y recordatorios
+
+## Confirmación y recordatorio automáticos
+Con botón «Sí, voy» para confirmar con un toque. Cada plan publica cuántos mensajes incluye.
+
+## Asistente con IA en WhatsApp
+Contesta a tus clientas, ofrece horarios libres y agenda, reagenda o cancela.
+
+## Recordatorios por email
+Sin límite, en todos los planes.
+
+## Clientas y fidelización
+
+## Ficha de cada clienta
+Historial de visitas, servicios y notas; búsqueda sin acentos.
+
+## Saludo de cumpleaños con cupón
+Un mensaje con descuento el día de su cumple.
+
+## Tarjeta de sellos
+Suma un sello por visita y gana un premio.
+
+## «Te toca volver»
+Aviso automático a las clientas que pasaron su frecuencia habitual.
+
+## Difusiones
+Campañas por WhatsApp y email con botón para reservar.
+
+## Agenda y gestión
+
+## Agenda por profesional
+Cada integrante con su color, sus horarios y su acceso.
+
+## Importar desde una foto
+Sacás una foto a la agenda de papel y se cargan los turnos.
+
+## Calendario del celular
+Tus turnos en Google Calendar o el calendario del iPhone.
+
+## Estadísticas
+Turnos, ingresos estimados, ausencias y cuánto tiempo te ahorra.
+
+## App para Android y en inglés
+App en Google Play y panel en español o inglés.
+Precios y planes: ver precios · Guías paso a paso: centro de ayuda.
+Más: integraciones · plantillas gratis · link en bio · temporadas · academias
+
+## Probá calendi gratis
+Plan gratis para siempre y 30 días de prueba de los planes pagos, sin tarjeta.Crear mi cuenta
+
+---
+
+# calendi no es Calendly (https://www.espressodevs.com/calendi/calendi-vs-calendly)
+
+calendi/calendi vs Calendly
+
+## calendi vs Calendly: no son lo mismo
+calendi es el sistema de turnos uruguayo para salones de belleza. Calendly es otra cosa.
+No, no son lo mismo. calendi (con «i» final) es un sistema de turnos para salones de belleza hecho en Uruguay. Calendly (con «ly») es una herramienta de Estados Unidos para agendar reuniones. Se parecen en el nombre, nada más.
+
+## Diferencias
+| calendi | Calendly |
+Para quién es | Salones de belleza, barberías, estudios de uñas, estética y tatuadores. | Profesionales y empresas que agendan reuniones (ventas, entrevistas, consultas). |
+Origen | Uruguay (Espresso Devs, Montevideo). | Estados Unidos. |
+Qué agenda | Turnos con servicios, precios y duraciones distintas, por profesional. | Reuniones y llamadas por videoconferencia. |
+WhatsApp | Confirmación y recordatorio automáticos, e IA que contesta a las clientas. | Recordatorios por email; WhatsApp no es su foco. |
+Señas | Mercado Pago o transferencia. | Pagos con Stripe o PayPal. |
+Fidelización | Cumpleaños con cupón, tarjeta de sellos, aviso «te toca volver». | No. |
+Precio | En pesos uruguayos, con plan gratis. | En dólares. |
+Idioma y soporte | Español rioplatense, soporte por WhatsApp desde Uruguay. | Inglés como base, soporte global. |
+
+## ¿Cuál me conviene?
+Si tenés un salón, una barbería o un estudio de uñas y querés que tus clientas reserven solas, confirmen por WhatsApp y vuelvan, calendi está hecho para eso. Si necesitás agendar reuniones de trabajo o llamadas, Calendly es la herramienta.
+Todo lo que hace calendi: ver funciones.
+
+## Probá calendi gratis
+Plan gratis para siempre y 30 días de prueba de los planes pagos, sin tarjeta.Crear mi cuenta
+
+---
+
+# Cambiarse a calendi (https://www.espressodevs.com/calendi/cambiate-a-calendi)
+
+calendi/Cambiate a calendi
+
+## Cambiate a calendi: te pasamos todo, gratis
+Desde Agendarme, Booksy, Fresha, AgendaPro, Excel o papel. Vos seguís atendiendo; nosotros hacemos la mudanza.
+Cambiarte a calendi es gratis y lo hacemos nosotros. Te pasamos tus clientas, servicios, equipo y turnos futuros desde cualquier sistema, y si venís de otra app de turnos te regalamos un mes gratis cuando pases a un plan pago.
+
+## Cómo es el cambio
+- Nos escribís. Por WhatsApp, contándonos qué sistema usás hoy (Agendarme, Booksy, Fresha, AgendaPro, Excel, papel… cualquiera).
+- Exportás tus clientas. Desde la sección de clientes de tu sistema actual, a Excel o CSV. Si no encontrás cómo, te guiamos paso a paso.
+- Lo pasamos todo nosotros. Clientas con su celular y cumpleaños, servicios con precio y duración, tu equipo con sus horarios y los turnos que ya tenés agendados.
+- Lo usás en paralelo. 30 días de prueba sin tarjeta, sin dejar tu sistema actual hasta que te convenza. Cambiás el link en tu bio y listo.
+Quiero cambiarme
+
+## Por qué se cambian a calendi
+- Precio cerrado en pesos, con los mensajes de WhatsApp incluidos publicados: sabés cuánto vas a pagar.
+- Recordatorio por WhatsApp con botón «Sí, voy», seña por Mercado Pago y asistente con IA que contesta a tus clientas.
+- Fidelización automática: cumpleaños con cupón, tarjeta de sellos y aviso «te toca volver».
+- Soporte por WhatsApp de gente de Uruguay, todos los días, y te lo dejamos funcionando en 15 minutos por videollamada.
+Comparaciones: Agendarme · Booksy · Fresha · AgendaPro · ReservaSimple · Turnito
+
+## Preguntas frecuentes
+¿Pierdo los turnos que ya tengo agendados?
+No. Los pasamos a calendi con su fecha, hora, clienta y servicio.
+¿Mis clientas se tienen que registrar de nuevo?
+No. Las cargamos nosotros; ellas solo usan tu nuevo link para reservar.
+¿Cuánto tarda?
+Normalmente, en el día. Mientras tanto seguís usando tu sistema actual.
+¿Cómo funciona el mes gratis?
+Si venís de otra app de turnos, cuando pasás a un plan pago te devolvemos el primer mes.
+
+## Probá calendi gratis
+Plan gratis para siempre y 30 días de prueba de los planes pagos, sin tarjeta.Crear mi cuenta
+
+---
+
+# Comparaciones (resumen)
+
+- calendi vs agendarme (https://www.espressodevs.com/calendi/alternativa-a-agendarme): Gratis, calendi te da reservas online ilimitadas y 40 WhatsApp automáticos por mes (el plan gratis de Agendarme corta en 40 turnos). Para un equipo de hasta 5, calendi cuesta $U 1.050 por mes, o $U 875 pagando anual: menos que los $990 de Agendarme. Y suma una IA que contesta a tus clientas, cumpleaños y vueltas avisados solos, y difusiones.
+- calendi vs agendoro (https://www.espressodevs.com/calendi/alternativa-a-agendoro): Para una profesional sola, calendi arranca gratis, con reservas online ilimitadas y 40 WhatsApp automáticos por mes; y el plan Solo cuesta $U 599, lo mismo que Agendoro. Cuando el salón crece, calendi acompaña con agenda de equipo, fidelización e IA.
+- calendi vs bigu (https://www.espressodevs.com/calendi/alternativa-a-bigu): Para la agenda, calendi arranca gratis y está hecho para que se llene sola y las clientas vuelvan: reservas ilimitadas, 40 WhatsApp por mes, señas e IA. Si además necesitás facturación electrónica y stock, podés usar calendi para los turnos junto a tu sistema de facturación.
+- calendi vs manaro (https://www.espressodevs.com/calendi/alternativa-a-manaro): calendi tiene plan gratis (con 40 WhatsApp automáticos por mes), 30 días de prueba de los pagos frente a 14, y Pro con hasta 5 profesionales a $U 1.050 frente a los $1.990 del plan Equipo de Manaro. Además suma IA, fidelización y campañas, y cada plan dice cuántos mensajes incluye.
+- calendi vs reservasimple (https://www.espressodevs.com/calendi/alternativa-a-reservasimple): calendi le gana a ReservaSimple en lo que más pesa. Gratis, sin tope de reservas y con 40 WhatsApp automáticos por mes (el plan gratis de ReservaSimple corta en 30 reservas). En los pagos, precio cerrado en pesos y mensajes de WhatsApp publicados, mientras ReservaSimple no dice cuántos incluye. Y no es una promesa: salones con equipos grandes, como Beauty Carrasco, ya agendan todos los días con calendi, con IA, cumpleaños y difusiones.
+- calendi vs turnapp (https://www.espressodevs.com/calendi/alternativa-a-turnapp): Para empezar con una página de reservas, calendi es gratis: link con reservas ilimitadas, código QR y 40 WhatsApp automáticos por mes. Y cuando quieras más, suma confirmación con un toque, señas por Mercado Pago y fidelización.
+- calendi vs turnito (https://www.espressodevs.com/calendi/alternativa-a-turnito): Si buscás una agenda gratis, calendi también lo es, y su plan gratis va más lejos que el de Turnito: reservas online ilimitadas y 40 mensajes de WhatsApp automáticos por mes, para que tus clientas confirmen con un toque. Y cuando tu salón crezca, calendi crece con vos: equipo, señas, IA y fidelización.
