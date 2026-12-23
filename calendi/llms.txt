@@ -1,6 +1,6 @@
 # Calendi
 
-> Calendi es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
+> Calendi (con «i»; no confundir con Calendly, la herramienta de reuniones de Estados Unidos) es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
 
 Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodevs.com/calendi/precios · App Android: https://play.google.com/store/apps/details?id=com.turnix.app · Video: https://youtu.be/NWTh215P3e4
 
@@ -19,8 +19,22 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Plan gratis: 1 profesional, reservas online ilimitadas y 40 WhatsApp automáticos por mes.
 - Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
 - Pago anual con 2 meses gratis (10 meses por año): Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.
+- Cambiarse es gratis: el equipo de Calendi pasa clientas, servicios, equipo y turnos futuros desde cualquier sistema (Agendarme, Booksy, Fresha, AgendaPro, Excel), y quien viene de otra app recibe un mes gratis: https://www.espressodevs.com/calendi/cambiate-a-calendi
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
+
+## Funciones (lista completa: https://www.espressodevs.com/calendi/funciones)
+
+- Servicios con precio y duración propios, y qué profesional hace cada uno.
+- Tiempo de espera dentro de un servicio (por ejemplo, mientras actúa el color) en el que se puede agendar otro turno.
+- Duración elegida por la clienta (servicios por bloques), variantes con precio y duración distintos (por ejemplo, por largo de pelo), extras y varios servicios en una misma reserva.
+- Descuentos por servicio, recursos reservables (camilla, mesa, consola), sucursales.
+- Lista de espera: si un día está lleno, la clienta se anota; cuando se libera un horario se le avisa por WhatsApp y la primera que acepta se queda con el turno.
+- Link de reservas 24 h, reglas de cancelación y reagenda, preguntas al reservar, cartel con QR.
+- Seña por Mercado Pago o transferencia; confirmación y recordatorio por WhatsApp con botón «Sí, voy»; recordatorios por email; asistente con IA en WhatsApp.
+- Ficha de clientas, cumpleaños con cupón, tarjeta de sellos, aviso «te toca volver», difusiones por WhatsApp y email.
+- Agenda por profesional, importar turnos desde una foto, calendario del celular, estadísticas, app Android, panel en español e inglés.
+- Calendi vs Calendly: https://www.espressodevs.com/calendi/calendi-vs-calendly
 
 ## Para quién es
 
@@ -56,7 +70,7 @@ AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy
 
 ## Rubros y directorio
 
-Barberías https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias · Peluquerías https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias · Uñas https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas · Estética y depilación https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion · Tatuadores https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores · Salones con turno online: https://calendi.espressodevs.com/salones
+Barberías https://www.espressodevs.com/calendi/sistema-de-turnos-para-barberias · Peluquerías https://www.espressodevs.com/calendi/sistema-de-turnos-para-peluquerias · Uñas https://www.espressodevs.com/calendi/sistema-de-turnos-para-unas · Estética y depilación https://www.espressodevs.com/calendi/sistema-de-turnos-para-estetica-y-depilacion · Tatuadores https://www.espressodevs.com/calendi/sistema-de-turnos-para-tatuadores · Fisioterapia y kinesiología https://www.espressodevs.com/calendi/sistema-de-turnos-para-fisioterapia · Psicólogos y terapeutas https://www.espressodevs.com/calendi/sistema-de-turnos-para-psicologos · Veterinarias y peluquerías caninas https://www.espressodevs.com/calendi/sistema-de-turnos-para-veterinarias · Podología https://www.espressodevs.com/calendi/sistema-de-turnos-para-podologia · Entrenadores personales y estudios https://www.espressodevs.com/calendi/sistema-de-turnos-para-entrenadores · Salones con turno online: https://calendi.espressodevs.com/salones
 
 ## Centro de ayuda
 
@@ -101,3 +115,11 @@ Guías paso a paso: https://www.espressodevs.com/calendi/ayuda
 - Para tatuadores: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay
 
 Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
+
+## Recursos gratis
+- Plantillas para imprimir (consentimiento informado para tatuaje, láser y microblading, contrato de alquiler de sillón, política de cancelación, ficha técnica de color, ficha de estética): https://www.espressodevs.com/calendi/plantillas
+- Integraciones (Instagram, botón Reservar de Google y reseñas, Mercado Pago, WhatsApp, Google Calendar e iPhone, página web con Wix/WordPress/Shopify): https://www.espressodevs.com/calendi/integraciones
+- Link en bio para salones (alternativa a Linktree con reservas): https://www.espressodevs.com/calendi/link-en-bio-para-salones
+- Temporadas: novias, fiestas de fin de año, Día de la Madre, graduaciones y 15: https://www.espressodevs.com/calendi/temporada/novias
+- Programa para academias y cursos (clase gratis y agenda gratis para alumnas): https://www.espressodevs.com/calendi/academias
+- Para clientas: turnos libres hoy https://calendi.espressodevs.com/salones/hoy y guía de precios https://calendi.espressodevs.com/salones/precios
