@@ -4,6 +4,8 @@
 
 Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodevs.com/calendi/precios · App Android: https://play.google.com/store/apps/details?id=com.turnix.app · Video: https://youtu.be/NWTh215P3e4
 
+Versión completa para IA: https://www.espressodevs.com/calendi/llms-full.txt
+
 ## Precios (pesos uruguayos por mes, diciembre de 2026)
 
 | Equipo | Plan | Precio | WhatsApp automáticos por mes |
@@ -153,6 +155,9 @@ Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
 - Balayage o mechas: ¿cuál pedir?: https://www.espressodevs.com/calendi/blog/balayage-o-mechas
 - Cuidado de la barba: guía rápida: https://www.espressodevs.com/calendi/blog/cuidado-de-la-barba
 - ¿Qué es la manicura rusa?: https://www.espressodevs.com/calendi/blog/que-es-la-manicura-rusa
+- Ideas de promociones para tu salón, mes por mes: https://www.espressodevs.com/calendi/blog/ideas-de-promociones-para-salones
+- Cómo hacer que tus clientas vuelvan: https://www.espressodevs.com/calendi/blog/como-hacer-que-tus-clientas-vuelvan
+- Qué poner en la bio de Instagram de tu salón: https://www.espressodevs.com/calendi/blog/bio-de-instagram-para-salones
 
 ## Prensa
 - Datos, logos y contacto (calendi, hecho en Uruguay por EspressoDevs desde febrero de 2025; no es Calendly): https://www.espressodevs.com/calendi/prensa
