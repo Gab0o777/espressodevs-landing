@@ -19,6 +19,7 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Plan gratis: 1 profesional, reservas online ilimitadas y 40 WhatsApp automáticos por mes.
 - Asistente con IA que contesta los WhatsApp de las clientas: versiones "con IA" desde $U 999 por mes.
 - Pago anual con 2 meses gratis (10 meses por año): Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.
+- Cambiarse es gratis: el equipo de Calendi pasa clientas, servicios, equipo y turnos futuros desde cualquier sistema (Agendarme, Booksy, Fresha, AgendaPro, Excel), y quien viene de otra app recibe un mes gratis: https://www.espressodevs.com/calendi/cambiate-a-calendi
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
 
