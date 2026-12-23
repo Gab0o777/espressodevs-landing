@@ -33,6 +33,8 @@ for path in glob.glob('calendi/**/*.html', recursive=True) + ['calendi/llms.txt'
     n = s.replace(OLD + '/', DOMAIN + '/').replace(OLD + '"', DOMAIN + '"').replace(OLD + '\n', DOMAIN + '\n').replace(OLD + ' ', DOMAIN + ' ')
     n = re.sub(r'href="/calendi/(?!assets/|[^"]*\.(?:css|js|png|jpe?g|webp|svg|mp4|ico|json|txt)")([^"]*)"', r'href="/\1"', n)
     n = n.replace('href="/calendi/"', 'href="/"').replace('href="/calendi"', 'href="/"')
+    # Directorio, guía de precios y turnos hoy: del host viejo de la app al dominio nuevo
+    n = n.replace('https://calendi.espressodevs.com/salones', DOMAIN + '/salones')
     write(path, n, s)
 
 # 2. resto del sitio: links a Calendi -> calendi.uy
@@ -43,10 +45,17 @@ for path in [p for p in glob.glob('**/*.html', recursive=True) if not p.startswi
     n = re.sub(r'href="/calendi/(?!assets/)([^"]*)"', rf'href="{DOMAIN}/\1"', n)
     write(path, n, s)
 
-# 3. sitemap
+# 3. sitemap: las URLs de Calendi salen del sitemap de espressodevs.com y pasan a calendi/sitemap.xml
+#    (con el host calendi.uy). La app las lee de ahí para el sitemap de calendi.uy (app/sitemap.ts).
 s = open('sitemap.xml').read()
-n = re.sub(r'\s*<url>\s*<loc>https://www\.espressodevs\.com/calendi[^<]*</loc>.*?</url>', '', s, flags=re.S)
-write('sitemap.xml', n, s)
+pat = r'\s*<url>\s*<loc>https://www\.espressodevs\.com/calendi[^<]*</loc>.*?</url>'
+urls = [u.replace(OLD, DOMAIN) for u in re.findall(pat, s, flags=re.S)]
+write('sitemap.xml', re.sub(pat, '', s, flags=re.S), s)
+if urls:
+    cs = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(urls) + '\n</urlset>\n'
+    changed.append('calendi/sitemap.xml')
+    if not dry:
+        open('calendi/sitemap.xml', 'w').write(cs)
 
 # 4. redirects
 s = open('vercel.json').read()
