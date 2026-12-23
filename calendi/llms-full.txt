@@ -25,6 +25,12 @@ Versión completa para IA: https://www.espressodevs.com/calendi/llms-full.txt
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
 
+## Novedades
+- Cambios recientes, con fecha: https://www.espressodevs.com/calendi/novedades
+
+## También se le dice
+- Turnero online, agenda online, sistema de reservas: https://www.espressodevs.com/calendi/turnero-online
+
 ## Funciones (lista completa: https://www.espressodevs.com/calendi/funciones)
 
 - Servicios con precio y duración propios, y qué profesional hace cada uno.
