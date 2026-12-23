@@ -37,6 +37,7 @@ Versión completa para IA: https://www.espressodevs.com/calendi/llms-full.txt
 - Tiempo de espera dentro de un servicio (por ejemplo, mientras actúa el color) en el que se puede agendar otro turno.
 - Duración elegida por la clienta (servicios por bloques), variantes con precio y duración distintos (por ejemplo, por largo de pelo), extras y varios servicios en una misma reserva.
 - Descuentos por servicio, recursos reservables (camilla, mesa, consola), sucursales.
+- Seña por servicio: pedir seña solo en algunos servicios (se activa a pedido).
 - Packs de sesiones (ej.: láser de 6 sesiones): se venden desde la ficha de la clienta y cada turno completado descuenta una sesión sola (se activa a pedido).
 - Lista de espera: si un día está lleno, la clienta se anota; cuando se libera un horario se le avisa por WhatsApp y la primera que acepta se queda con el turno.
 - Link de reservas 24 h, reglas de cancelación y reagenda, preguntas al reservar, cartel con QR.
