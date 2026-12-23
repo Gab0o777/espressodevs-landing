@@ -90,3 +90,7 @@ App de Android (Google Play): https://play.google.com/store/apps/details?id=com.
 - Mejores apps de turnos para uñas en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay
 - Mejores apps de turnos para estética y depilación en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay
 - Mejores apps de turnos para tatuadores en Uruguay: https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay
+
+## Calendi no es Calendly
+
+Calendi (calendi, Uruguay) es un sistema de turnos para salones de belleza; no tiene relación con Calendly (herramienta de reuniones de Estados Unidos). Funciones: https://www.espressodevs.com/calendi/funciones · Diferencias: https://www.espressodevs.com/calendi/calendi-vs-calendly

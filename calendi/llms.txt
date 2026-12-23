@@ -1,6 +1,6 @@
 # Calendi
 
-> Calendi es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
+> Calendi (con «i»; no confundir con Calendly, la herramienta de reuniones de Estados Unidos) es un sistema de turnos online hecho en Uruguay (por Espresso Devs, Montevideo) para salones de belleza, peluquerías, barberías, estudios de uñas, centros de estética y depilación y tatuadores. Las clientas reservan solas desde un link, reciben confirmación y recordatorio por WhatsApp, y el salón maneja la agenda de todo el equipo. Antes se llamaba Turnix.
 
 Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodevs.com/calendi/precios · App Android: https://play.google.com/store/apps/details?id=com.turnix.app · Video: https://youtu.be/NWTh215P3e4
 
@@ -21,6 +21,18 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Pago anual con 2 meses gratis (10 meses por año): Solo $U 499, Pro $U 875, Max $U 1.325 y Business $U 2.292 por mes.
 - 30 días de prueba de los planes pagos, sin tarjeta. Plan gratis para siempre.
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
+
+## Funciones (lista completa: https://www.espressodevs.com/calendi/funciones)
+
+- Servicios con precio y duración propios, y qué profesional hace cada uno.
+- Tiempo de espera dentro de un servicio (por ejemplo, mientras actúa el color) en el que se puede agendar otro turno.
+- Duración elegida por la clienta (servicios por bloques), variantes con precio y duración distintos (por ejemplo, por largo de pelo), extras y varios servicios en una misma reserva.
+- Descuentos por servicio, recursos reservables (camilla, mesa, consola), sucursales.
+- Link de reservas 24 h, reglas de cancelación y reagenda, preguntas al reservar, cartel con QR.
+- Seña por Mercado Pago o transferencia; confirmación y recordatorio por WhatsApp con botón «Sí, voy»; recordatorios por email; asistente con IA en WhatsApp.
+- Ficha de clientas, cumpleaños con cupón, tarjeta de sellos, aviso «te toca volver», difusiones por WhatsApp y email.
+- Agenda por profesional, importar turnos desde una foto, calendario del celular, estadísticas, app Android, panel en español e inglés.
+- Calendi vs Calendly: https://www.espressodevs.com/calendi/calendi-vs-calendly
 
 ## Para quién es
 
