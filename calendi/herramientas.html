@@ -197,11 +197,11 @@
     <section class="rb-hero" style="grid-template-columns:1.3fr .7fr;margin-bottom:10px">
       <div>
         <h1>Herramientas <span>gratis</span> para salones y barberías</h1>
-        <p class="rb-lead">Ocho herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
+        <p class="rb-lead">Diez herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
       </div>
       <img src="/calendi/assets/calendi_preparado_tiempo.webp" alt="La mascota de calendi lista para ayudarte" />
     </section>
-    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a></div>
+    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a><a href="/calendi/herramientas/generador-de-nombres-para-salon">Generador de nombres para salón de uñas, peluquería o barbería</a><a href="/calendi/herramientas/generador-de-bio-de-instagram-para-salones">Generador de bio de Instagram para salones y barberías</a></div>
     <section class="tool-sec" id="recordatorio"><h2>Generador de recordatorios de turno por WhatsApp</h2><p class="sub">Armá el mensaje de confirmación o recordatorio con tus datos y copialo. Guía: <a href="/calendi/blog/plantillas-recordatorio-turno-whatsapp">12 plantillas para copiar</a>.</p><div class="tool-box" id="tool-reminder">
 <div class="tool-grid">
 <label>Nombre de la clienta<input id="tr-n" value="Lucía"></label>
@@ -339,6 +339,43 @@ var o='Con porcentaje, el profesional paga <strong>'+f(porc)+'</strong> y se que
 if(eq)o+='<br>Punto de equilibrio: con una facturación de '+f(eq)+' por mes da lo mismo. '+(fac>eq?'Por encima, al profesional le conviene el monto fijo; al local, el porcentaje.':'Por debajo, al profesional le conviene el porcentaje; al local, el monto fijo.');
 $('as-out').innerHTML=o}
 ['as-f','as-p','as-x'].forEach(function(i){$(i).addEventListener('input',calc)});calc()})();</script>
+</section>
+    <section class="tool-sec" id="nombres"><h2>Generador de nombres para tu salón</h2><p class="sub">Elegí el rubro y el estilo, y te damos ideas de nombre. Tocá «Más ideas» las veces que quieras.</p>
+<div class="tool-grid">
+<label>Rubro<select id="nm-r"><option value="unas">Uñas</option><option value="pelu">Peluquería</option><option value="barber">Barbería</option><option value="estetica">Estética</option><option value="lash">Pestañas y cejas</option></select></label>
+<label>Estilo<select id="nm-e"><option value="elegante">Elegante</option><option value="divertido">Divertido</option><option value="minimal">Minimalista</option></select></label>
+<label>Tu nombre o una palabra (opcional)<input id="nm-p" placeholder="Ej: Sofi, Luna, Pocitos"></label>
+</div>
+<div id="nm-out" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:16px"></div>
+<p style="margin-top:12px"><button type="button" class="btn btn-acid" id="nm-go">Más ideas</button></p>
+<p class="tool-note">Antes de decidir, fijate que el nombre esté libre en Instagram y que nadie lo use en tu zona.</p>
+<script>(function(){var $=function(i){return document.getElementById(i)};
+var W={unas:{elegante:['Nail Studio','Nails & Co','Atelier de Uñas','Manos de Seda','Esmalte Fino','Petite Nails','Glam Nails','Nácar'],divertido:['Uñas al Toque','Brillito','La Uñería','Purpurina','Nail Party','Pintadas','Uñas Felices','Mil Colores'],minimal:['Nail Room','Uña','Manos','Nail Bar','Studio N','Tono','Esmalte','Mano']},
+pelu:{elegante:['Salón','Atelier','Hair Studio','Maison','Estilo','Coiffure','Corte Fino','Mechón'],divertido:['Pelo Loco','La Melena','Despeinada','Rulitos','Flequillo','Tijeritas','Pelucona','Brushing Club'],minimal:['Hair Room','Pelo','Corte','Studio','Raíz','Mechón','Tijera','Hebra']},
+barber:{elegante:['Barber Club','Barbería','The Gentleman','Navaja Fina','Old School Barber','Barbería Clásica','Fade House','Black Label'],divertido:['Los Barbas','Fade Zone','Navajazo','Barbudo','La Peluca','Corte y Charla','Los Tijeras','Bigote'],minimal:['Barber','Fade','Navaja','Corte','Barba','Filo','Línea','Degradé']},
+estetica:{elegante:['Estética','Spa','Beauty Lab','Skin Studio','Bienestar','Piel de Seda','Belle','Essence'],divertido:['Mimos','Glow Up','Piel Feliz','Relax Club','Spa Express','Brillo','Mimo a Mimo','Ritual'],minimal:['Skin','Piel','Glow','Calma','Esencia','Pura','Lab','Cuerpo']},
+lash:{elegante:['Lash Studio','Brow Bar','Mirada','Lash Atelier','Ojos de Seda','Pestañas & Cejas','Brow House','Lash Lounge'],divertido:['Pestañazo','Cejas Perfectas','Lash Party','Mirada Matadora','Ojitos','Cejita','Pestañita','Lashes Club'],minimal:['Lash','Brow','Mirada','Ojo','Arco','Pestaña','Línea','Volumen']}};
+var fmt=['{w}','{w} {p}','{p} {w}','{w} by {p}','{p} · {w}','Casa {p}'];
+function gen(){var r=$('nm-r').value,e=$('nm-e').value,p=($('nm-p').value||'').trim(),ws=W[r][e].slice().sort(function(){return Math.random()-.5}),out=[];
+ws.slice(0,9).forEach(function(w,i){var f=p?fmt[(i+Math.floor(Math.random()*fmt.length))%fmt.length]:'{w}';if(!p&&f!=='{w}')f='{w}';out.push(f.replace('{w}',w).replace('{p}',p))});
+$('nm-out').innerHTML=out.map(function(n){return '<div style="background:#F5F6FF;border:1px solid #E4E6FF;border-radius:14px;padding:14px 16px;font-weight:900;font-size:18px;color:#12175E">'+n.replace(/</g,'&lt;')+'</div>'}).join('')}
+['nm-r','nm-e','nm-p'].forEach(function(i){$(i).addEventListener('input',gen)});$('nm-go').addEventListener('click',gen);gen()})();</script>
+</section>
+    <section class="tool-sec" id="bio"><h2>Generador de bio de Instagram para salones</h2><p class="sub">Completá tus datos y copiá una bio lista, con tu link de reservas.</p>
+<div class="tool-grid">
+<label>Qué hacés<input id="bi-q" value="Uñas: kapping, soft gel y semipermanente"></label>
+<label>Dónde<input id="bi-d" value="Pocitos, Montevideo"></label>
+<label>Un detalle que te diferencia<input id="bi-x" value="Manicura rusa · Diseños a mano"></label>
+<label>Tu link de reservas<input id="bi-l" value="calendi.espressodevs.com/book/mi-salon"></label>
+</div>
+<div id="bi-out" style="display:grid;gap:10px;margin-top:16px"></div>
+<p class="tool-note">Instagram permite hasta 150 caracteres en la bio. El link va en el campo «Enlaces».</p>
+<script>(function(){var $=function(i){return document.getElementById(i)};
+function gen(){var q=$('bi-q').value.trim(),d=$('bi-d').value.trim(),x=$('bi-x').value.trim(),l=$('bi-l').value.trim();
+var o=['💅 '+q+'\n📍 '+d+'\n✨ '+x+'\n👇 Reservá tu turno online','✨ '+q+'\n'+x+'\n📍 '+d+'\n📅 Turnos online 24 h 👇','📍 '+d+' · '+q+'\n'+x+'\n💬 Reservá sin escribir: link 👇'];
+$('bi-out').innerHTML=o.map(function(t,i){var n=t.replace(/\n/g,' ').length;return '<div style="background:#F5F6FF;border:1px solid #E4E6FF;border-radius:14px;padding:14px 16px;white-space:pre-line;font-weight:700">'+t.replace(/</g,'&lt;')+'<div style="font-size:13px;color:'+(n>150?'#D4183D':'#4A4A6A')+';margin-top:8px">'+n+'/150 caracteres · Link: '+l.replace(/</g,'&lt;')+'</div><button type="button" class="btn btn-acid" style="margin-top:8px" data-i="'+i+'">Copiar</button></div>'}).join('');
+$('bi-out').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){navigator.clipboard.writeText(o[+b.dataset.i]);b.textContent='¡Copiado!'})})}
+['bi-q','bi-d','bi-x','bi-l'].forEach(function(i){$(i).addEventListener('input',gen)});gen()})();</script>
 </section>
     <section class="rb-sec rb-cta">
       <h2>¿Y si todo esto pasara solo?</h2>

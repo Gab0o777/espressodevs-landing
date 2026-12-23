@@ -119,6 +119,8 @@ Guías paso a paso: https://www.espressodevs.com/calendi/ayuda
 Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
 
 ## Recursos gratis
+- Generador de nombres para salones: https://www.espressodevs.com/calendi/herramientas/generador-de-nombres-para-salon
+- Generador de bio de Instagram para salones: https://www.espressodevs.com/calendi/herramientas/generador-de-bio-de-instagram-para-salones
 - ¿Alcanza con WhatsApp Business para dar turnos?: https://www.espressodevs.com/calendi/calendi-vs-whatsapp-business
 - ¿Google Calendar sirve para los turnos de tu salón?: https://www.espressodevs.com/calendi/calendi-vs-google-calendar
 - Calculadora de precio por servicio (materiales, tiempo, gastos fijos, comparado con el precio típico en Uruguay): https://www.espressodevs.com/calendi/herramientas/calculadora-de-precio-por-servicio
