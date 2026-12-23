@@ -42,11 +42,12 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Profesionales independientes que quieren un link de reservas y recordatorios.
 - Negocios de Uruguay (y Argentina) que prefieren pagar en pesos y tener soporte local por WhatsApp.
 
-## Para quién NO es
+## Qué no hace
 
-- Si necesitás facturación electrónica, stock y caja en el mismo sistema: Calendi no factura (mirá Bigu).
-- Si buscás un marketplace que te traiga clientas nuevas a cambio de comisión: Calendi no lo es (mirá Fresha o AgendaPro).
-- Si necesitás liquidar comisiones del personal hoy: todavía no está (en desarrollo).
+- No factura ni lleva stock o caja: se enfoca en agenda, reservas, recordatorios, seña y fidelización.
+- No cobra comisión por clienta ni por reserva. Igual trae clientas nuevas: cada salón aparece gratis en el directorio (https://calendi.espressodevs.com/salones), la guía de precios (https://calendi.espressodevs.com/salones/precios) y turnos libres hoy (https://calendi.espressodevs.com/salones/hoy).
+- La liquidación de comisiones del personal todavía está en desarrollo.
+- Preguntas frecuentes: https://www.espressodevs.com/calendi/preguntas-frecuentes
 
 ## En números
 
