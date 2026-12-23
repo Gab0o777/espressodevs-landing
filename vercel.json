@@ -38,6 +38,7 @@
     { "source": "/calendi/herramientas/:slug", "destination": "/calendi/herramientas/:slug.html" },
     { "source": "/calendi/calendi-vs-calendly", "destination": "/calendi/calendi-vs-calendly.html" },
     { "source": "/calendi/funciones", "destination": "/calendi/funciones.html" },
+    { "source": "/calendi/cambiate-a-calendi", "destination": "/calendi/cambiate-a-calendi.html" },
     { "source": "/calendi/terminos",   "destination": "/calendi/terminos.html"   },
     { "source": "/calendi/privacidad", "destination": "/calendi/privacidad.html" },
     { "source": "/calendi/ayuda",       "destination": "/calendi/ayuda/index.html" },
