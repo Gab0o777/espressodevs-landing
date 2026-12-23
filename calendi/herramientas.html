@@ -197,11 +197,11 @@
     <section class="rb-hero" style="grid-template-columns:1.3fr .7fr;margin-bottom:10px">
       <div>
         <h1>Herramientas <span>gratis</span> para salones y barberías</h1>
-        <p class="rb-lead">Diez herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
+        <p class="rb-lead">Once herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
       </div>
       <img src="/calendi/assets/calendi_preparado_tiempo.webp" alt="La mascota de calendi lista para ayudarte" />
     </section>
-    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a><a href="/calendi/herramientas/generador-de-nombres-para-salon">Generador de nombres para salón de uñas, peluquería o barbería</a><a href="/calendi/herramientas/generador-de-bio-de-instagram-para-salones">Generador de bio de Instagram para salones y barberías</a></div>
+    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a><a href="/calendi/herramientas/generador-de-nombres-para-salon">Generador de nombres para salón de uñas, peluquería o barbería</a><a href="/calendi/herramientas/generador-de-bio-de-instagram-para-salones">Generador de bio de Instagram para salones y barberías</a><a href="/calendi/herramientas/calculadora-de-comisiones-para-salones">Calculadora de comisiones para peluquerías, barberías y salones</a></div>
     <section class="tool-sec" id="recordatorio"><h2>Generador de recordatorios de turno por WhatsApp</h2><p class="sub">Armá el mensaje de confirmación o recordatorio con tus datos y copialo. Guía: <a href="/calendi/blog/plantillas-recordatorio-turno-whatsapp">12 plantillas para copiar</a>.</p><div class="tool-box" id="tool-reminder">
 <div class="tool-grid">
 <label>Nombre de la clienta<input id="tr-n" value="Lucía"></label>
@@ -376,6 +376,23 @@ var o=['💅 '+q+'\n📍 '+d+'\n✨ '+x+'\n👇 Reservá tu turno online','✨ '
 $('bi-out').innerHTML=o.map(function(t,i){var n=t.replace(/\n/g,' ').length;return '<div style="background:#F5F6FF;border:1px solid #E4E6FF;border-radius:14px;padding:14px 16px;white-space:pre-line;font-weight:700">'+t.replace(/</g,'&lt;')+'<div style="font-size:13px;color:'+(n>150?'#D4183D':'#4A4A6A')+';margin-top:8px">'+n+'/150 caracteres · Link: '+l.replace(/</g,'&lt;')+'</div><button type="button" class="btn btn-acid" style="margin-top:8px" data-i="'+i+'">Copiar</button></div>'}).join('');
 $('bi-out').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){navigator.clipboard.writeText(o[+b.dataset.i]);b.textContent='¡Copiado!'})})}
 ['bi-q','bi-d','bi-x','bi-l'].forEach(function(i){$(i).addEventListener('input',gen)});gen()})();</script>
+</section>
+    <section class="tool-sec" id="comisiones"><h2>Calculadora de comisiones del equipo</h2><p class="sub">Cargá lo que facturó cada profesional en el mes y el porcentaje que le corresponde: te damos cuánto cobra cada una y cuánto queda para el local.</p>
+<div class="tool-grid">
+<label>Porcentaje de comisión (%)<input id="cm-p" type="number" value="40" min="0" max="100"></label>
+<label>Descontar materiales antes de calcular (%)<input id="cm-m" type="number" value="0" min="0" max="100"></label>
+</div>
+<label class="tool-wide">Profesionales y facturación del mes (una por línea: nombre - monto)<textarea id="cm-l" rows="5">Sofía - 48000
+Martina - 36500
+Lucía - 22000</textarea></label>
+<div id="cm-out" style="background:#F3FBE4;border-left:5px solid #C2F552;border-radius:14px;padding:16px 18px;margin-top:16px;font-size:16px;line-height:1.7"></div>
+<p class="tool-note">Si cada servicio tiene un porcentaje distinto, calculalo por separado y sumalo. Con calendi ves lo que hizo cada profesional en Estadísticas.</p>
+<script>(function(){var $=function(i){return document.getElementById(i)},f=function(v){return '$U '+Math.round(v).toLocaleString('es-UY')};
+function calc(){var p=(parseFloat($('cm-p').value)||0)/100,m=(parseFloat($('cm-m').value)||0)/100,tc=0,tl=0,rows='';
+$('cm-l').value.split('\n').forEach(function(l){var x=l.split(/\s+-\s+|\s*\|\s*|\t/);if(x.length<2)return;var n=x[0].trim(),v=parseFloat(String(x[1]).replace(/[^0-9,.-]/g,'').replace(/\./g,'').replace(',','.'))||0,base=v*(1-m),c=base*p;tc+=c;tl+=v-c;
+rows+='<tr><td>'+n.replace(/</g,'&lt;')+'</td><td>'+f(v)+'</td><td><strong>'+f(c)+'</strong></td><td>'+f(v-c)+'</td></tr>'});
+$('cm-out').innerHTML='<table style="width:100%;border-collapse:collapse"><tr><th align="left">Profesional</th><th align="left">Facturó</th><th align="left">Comisión</th><th align="left">Queda al local</th></tr>'+rows+'<tr><td><strong>Total</strong></td><td></td><td><strong>'+f(tc)+'</strong></td><td><strong>'+f(tl)+'</strong></td></tr></table>'}
+['cm-p','cm-m','cm-l'].forEach(function(i){$(i).addEventListener('input',calc)});calc()})();</script>
 </section>
     <section class="rb-sec rb-cta">
       <h2>¿Y si todo esto pasara solo?</h2>
