@@ -2851,9 +2851,7 @@
         if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
       });
 
-      // reproducir el video apenas entra a la página
-      video.muted = true;
-      openModal();
+      // El video se abre solo al tocar «Ver video» (abrirlo solo tapaba la página; Google lo penaliza en celular).
     })();
 
     // carruseles con scroll horizontal + flechas + dots
