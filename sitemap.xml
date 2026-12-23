@@ -845,4 +845,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-pestanas-y-cejas-uruguay</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-masajes-y-spa-uruguay</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluqueria-canina-uruguay</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
