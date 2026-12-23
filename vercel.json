@@ -63,6 +63,7 @@
     { "source": "/calendi/ayuda/:slug",       "destination": "/calendi/ayuda/:slug.html" },
     { "source": "/calendi/blog",       "destination": "/calendi/blog/index.html" },
     { "source": "/calendi/blog/",      "destination": "/calendi/blog/index.html" },
+    { "source": "/calendi/blog/feed.xml", "destination": "/calendi/blog/feed.xml" },
     { "source": "/calendi/blog/:slug", "destination": "/calendi/blog/:slug.html" }
   ],
   "headers": [
