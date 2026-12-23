@@ -58,6 +58,7 @@
     { "source": "/calendi/preguntas-frecuentes", "destination": "/calendi/preguntas-frecuentes.html" },
     { "source": "/calendi/llms-full.txt", "destination": "/calendi/llms-full.txt" },
     { "source": "/calendi/novedades", "destination": "/calendi/novedades.html" },
+    { "source": "/calendi/turnero-online", "destination": "/calendi/turnero-online.html" },
     { "source": "/calendi/terminos",   "destination": "/calendi/terminos.html"   },
     { "source": "/calendi/privacidad", "destination": "/calendi/privacidad.html" },
     { "source": "/calendi/ayuda",       "destination": "/calendi/ayuda/index.html" },
