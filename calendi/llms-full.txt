@@ -361,6 +361,15 @@ Asesoría gratuita
 Escribinos y te damos atención personalizada: te ayudamos a elegir el plan, configurar tu agenda y sacarle el máximo a calendi. Te respondemos todos los días, de 7 a 21 h.
 Escribinos por WhatsApp
 Precio de referencia en tu moneda según el tipo de cambio del día. La facturación se realiza en pesos uruguayos (UYU).
+
+## Precios de calendi en Uruguay (pesos por mes)
+Plan | Equipo | WhatsApp automáticos por mes | Precio por mes | Con IA que contesta WhatsApp |
+Gratis | 1 profesional | 40 | $U 0 | — |
+Solo | 1 profesional | 40 | $U 599 | $U 999 |
+Pro | Hasta 5 profesionales | 300 | $U 1.050 | $U 1.799 |
+Max | Hasta 10 profesionales | 1.000 | $U 1.590 | $U 3.490 |
+Business | Sin tope de profesionales | 3.000 | $U 2.750 | Consultar |
+Precio cerrado para todo el equipo, sin cobro por profesional ni comisión por reserva. Pagando anual, 2 meses gratis. 30 días de prueba de los planes pagos, sin tarjeta. El plan gratis no vence.
 Agenda llena,corazón contento
 Producto
 - Funciones
