@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Blog de calendi</title>
+  <link>https://www.espressodevs.com/calendi/blog</link>
+  <atom:link href="https://www.espressodevs.com/calendi/blog/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Guías, precios y datos sobre salones de belleza, barberías y estudios de uñas en Uruguay.</description>
+  <language>es-UY</language>
+  <item>
+    <title>Cómo abrir tu estudio de uñas en Uruguay</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-abrir-un-estudio-de-unas-en-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-abrir-un-estudio-de-unas-en-uruguay</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Checklist para abrir tu estudio: equipamiento, formalización, precios, agenda y primeras clientas.</description>
+  </item>
+  <item>
+    <title>Cómo abrir tu barbería en Uruguay</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-abrir-una-barberia-en-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-abrir-una-barberia-en-uruguay</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Local, equipamiento, alquiler de sillón, precios y agenda: lo que hay que resolver antes de abrir.</description>
+  </item>
+  <item>
+    <title>Cómo ponerle precio a tus servicios</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-poner-precio-a-tus-servicios</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-poner-precio-a-tus-servicios</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>La fórmula para que cada servicio te deje ganancia, y cómo compararte con el mercado.</description>
+  </item>
+  <item>
+    <title>Alisado, keratina, botox o plástica: ¿cuál es para vos?</title>
+    <link>https://www.espressodevs.com/calendi/blog/alisado-keratina-botox-o-plastica</link>
+    <guid>https://www.espressodevs.com/calendi/blog/alisado-keratina-botox-o-plastica</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Qué hace cada tratamiento, cuánto dura y qué preguntar antes de reservar.</description>
+  </item>
+  <item>
+    <title>Balayage o mechas: ¿cuál pedir?</title>
+    <link>https://www.espressodevs.com/calendi/blog/balayage-o-mechas</link>
+    <guid>https://www.espressodevs.com/calendi/blog/balayage-o-mechas</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Cómo se hace cada técnica, cuánto dura y cada cuánto se retoca.</description>
+  </item>
+  <item>
+    <title>Cuidado de la barba: guía rápida</title>
+    <link>https://www.espressodevs.com/calendi/blog/cuidado-de-la-barba</link>
+    <guid>https://www.espressodevs.com/calendi/blog/cuidado-de-la-barba</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Lavado, aceite, perfilado y errores comunes.</description>
+  </item>
+  <item>
+    <title>¿Qué es la manicura rusa?</title>
+    <link>https://www.espressodevs.com/calendi/blog/que-es-la-manicura-rusa</link>
+    <guid>https://www.espressodevs.com/calendi/blog/que-es-la-manicura-rusa</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>La técnica en seco con torno: cómo es y por qué el esmaltado dura más.</description>
+  </item>
+  <item>
+    <title>Tratamientos corporales: qué es cada uno</title>
+    <link>https://www.espressodevs.com/calendi/blog/maderoterapia-presoterapia-radiofrecuencia-drenaje</link>
+    <guid>https://www.espressodevs.com/calendi/blog/maderoterapia-presoterapia-radiofrecuencia-drenaje</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Qué es cada tratamiento, cómo es una sesión y qué preguntar antes de reservar.</description>
+  </item>
+  <item>
+    <title>Lifting de pestañas o extensiones: ¿cuál te conviene?</title>
+    <link>https://www.espressodevs.com/calendi/blog/lifting-de-pestanas-o-extensiones</link>
+    <guid>https://www.espressodevs.com/calendi/blog/lifting-de-pestanas-o-extensiones</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Qué es cada uno, cuánto dura y cuál conviene según el resultado que buscás.</description>
+  </item>
+  <item>
+    <title>Cómo hacer que te dure el semipermanente (y el kapping)</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-hacer-que-dure-el-semipermanente</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-hacer-que-dure-el-semipermanente</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Diez hábitos para que el semipermanente y el kapping duren casi un mes.</description>
+  </item>
+  <item>
+    <title>Cuidados después de un tatuaje, día por día</title>
+    <link>https://www.espressodevs.com/calendi/blog/cuidados-despues-de-un-tatuaje</link>
+    <guid>https://www.espressodevs.com/calendi/blog/cuidados-despues-de-un-tatuaje</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Qué hacer el primer día, la primera semana y el primer mes, y cuándo consultar.</description>
+  </item>
+  <item>
+    <title>Depilación con cera o láser: ¿cuál te conviene?</title>
+    <link>https://www.espressodevs.com/calendi/blog/depilacion-cera-o-laser</link>
+    <guid>https://www.espressodevs.com/calendi/blog/depilacion-cera-o-laser</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Cuánto dura cada una, cuántas sesiones y para quién conviene.</description>
+  </item>
+  <item>
+    <title>Cada cuánto cortarse el pelo</title>
+    <link>https://www.espressodevs.com/calendi/blog/cada-cuanto-cortarse-el-pelo</link>
+    <guid>https://www.espressodevs.com/calendi/blog/cada-cuanto-cortarse-el-pelo</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Degradé, corto, melena, largo, barba y flequillo: cada cuánto conviene.</description>
+  </item>
+  <item>
+    <title>Cuánto sale hacerse las uñas y cortarse el pelo en Uruguay (2027)</title>
+    <link>https://www.espressodevs.com/calendi/blog/precios-unas-y-peluqueria-uruguay-2027</link>
+    <guid>https://www.espressodevs.com/calendi/blog/precios-unas-y-peluqueria-uruguay-2027</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Precios reales de semipermanente, kapping, soft gel, pedicura y corte de pelo, con los precios que publican los salones.</description>
+  </item>
+  <item>
+    <title>Semipermanente, kapping o soft gel: ¿cuál te conviene?</title>
+    <link>https://www.espressodevs.com/calendi/blog/semipermanente-kapping-o-soft-gel</link>
+    <guid>https://www.espressodevs.com/calendi/blog/semipermanente-kapping-o-soft-gel</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Qué es cada uno, cuánto dura, cuánto sale en Uruguay y cuál te conviene según tus uñas.</description>
+  </item>
+  <item>
+    <title>Glosario de uñas: qué es cada cosa</title>
+    <link>https://www.espressodevs.com/calendi/blog/glosario-de-unas</link>
+    <guid>https://www.espressodevs.com/calendi/blog/glosario-de-unas</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Semipermanente, kapping, rubber, builder, polygel, soft gel, esculpidas, service y más, explicado en una línea.</description>
+  </item>
+  <item>
+    <title>Tipos de degradé: cuál pedirle a tu barbero</title>
+    <link>https://www.espressodevs.com/calendi/blog/tipos-de-degrade</link>
+    <guid>https://www.espressodevs.com/calendi/blog/tipos-de-degrade</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Low, mid y high fade, skin fade, taper, burst y drop: qué es cada uno y cuál pedir.</description>
+  </item>
+  <item>
+    <title>Mejores apps de turnos para barberías en Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-barberias-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-barberias-uruguay</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Comparamos las 10 apps de reservas que más aparecen cuando buscás un sistema de turnos para barberías en Uruguay: cuánto cuestan, qué incluyen y cuál…</description>
+  </item>
+  <item>
+    <title>Mejores apps de turnos para peluquerías en Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluquerias-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-peluquerias-uruguay</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Comparamos las 10 apps de reservas que más aparecen cuando buscás un sistema de turnos para peluquerías en Uruguay: cuánto cuestan, qué incluyen y…</description>
+  </item>
+  <item>
+    <title>Mejores apps de turnos para estudios de uñas en Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-unas-uruguay</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Comparamos las 10 apps de reservas que más aparecen cuando buscás un sistema de turnos para estudios de uñas en Uruguay: cuánto cuestan, qué incluyen…</description>
+  </item>
+  <item>
+    <title>Mejores apps de turnos para centros de estética y depilación en Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-estetica-y-depilacion-uruguay</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Comparamos las 10 apps de reservas que más aparecen cuando buscás un sistema de turnos para centros de estética y depilación en Uruguay: cuánto…</description>
+  </item>
+  <item>
+    <title>Mejores apps de turnos para estudios de tatuaje en Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-de-turnos-para-tatuadores-uruguay</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Comparamos las 10 apps de reservas que más aparecen cuando buscás un sistema de turnos para estudios de tatuaje en Uruguay: cuánto cuestan, qué…</description>
+  </item>
+  <item>
+    <title>Qué nos enseñaron más de 13.000 turnos en salones de Uruguay (2026)</title>
+    <link>https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026</link>
+    <guid>https://www.espressodevs.com/calendi/blog/radiografia-turnos-salones-uruguay-2026</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Miramos un año entero de turnos en salones de belleza, estética, uñas y barberías de Uruguay que usan Calendi. Te contamos qué días y horas se…</description>
+  </item>
+  <item>
+    <title>Las mejores apps de turnos en Uruguay (2026): comparativa de 14 opciones</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Si tenés un salón, una barbería o un centro de estética en Uruguay y estás eligiendo un sistema de turnos, esta es una guía honesta de las opciones…</description>
+  </item>
+  <item>
+    <title>Mensajes de recordatorio de turno por WhatsApp: 12 plantillas para copiar</title>
+    <link>https://www.espressodevs.com/calendi/blog/plantillas-recordatorio-turno-whatsapp</link>
+    <guid>https://www.espressodevs.com/calendi/blog/plantillas-recordatorio-turno-whatsapp</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Doce mensajes listos para copiar y pegar, para cada momento del turno: cuando la clienta reserva, el día antes, cuando hay seña, cuando necesita…</description>
+  </item>
+  <item>
+    <title>Cómo reducir las ausencias en tu salón: 9 medidas que funcionan</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-reducir-ausencias-turnos</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-reducir-ausencias-turnos</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Cada clienta que no viene es un hueco que ya no se puede vender. Te mostramos cuánto te cuesta por mes y las 9 medidas que más ausencias evitan, de…</description>
+  </item>
+  <item>
+    <title>Seña para turnos: cuánto cobrar y cómo pedirla sin perder clientas</title>
+    <link>https://www.espressodevs.com/calendi/blog/sena-para-turnos-cuanto-cobrar</link>
+    <guid>https://www.espressodevs.com/calendi/blog/sena-para-turnos-cuanto-cobrar</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>La seña es la herramienta más efectiva contra las ausencias, pero mal planteada espanta clientas. Te explicamos cuánto cobrar, en qué servicios…</description>
+  </item>
+  <item>
+    <title>Cómo poner un link de reservas en Instagram (bio, historias y WhatsApp)</title>
+    <link>https://www.espressodevs.com/calendi/blog/link-de-reservas-instagram</link>
+    <guid>https://www.espressodevs.com/calendi/blog/link-de-reservas-instagram</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Tus clientas ya te buscan en Instagram. Si en tu perfil hay un link para reservar, reservan ahí mismo, a cualquier hora, sin escribirte. Así se…</description>
+  </item>
+  <item>
+    <title>Agenda de turnos en papel, Excel o app: qué le conviene a tu salón</title>
+    <link>https://www.espressodevs.com/calendi/blog/agenda-de-turnos-papel-excel-o-app</link>
+    <guid>https://www.espressodevs.com/calendi/blog/agenda-de-turnos-papel-excel-o-app</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Muchos salones arrancan con un cuaderno y está perfecto. El problema aparece cuando la agenda crece. Te ayudamos a ver en qué punto estás y qué te…</description>
+  </item>
+  <item>
+    <title>Cómo conseguir más clientas para tu salón: 10 ideas que no requieren publicidad</title>
+    <link>https://www.espressodevs.com/calendi/blog/como-conseguir-mas-clientas-salon</link>
+    <guid>https://www.espressodevs.com/calendi/blog/como-conseguir-mas-clientas-salon</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <description>Antes de pagar publicidad, hay mucho que podés hacer con lo que ya tenés: tus clientas actuales, Google, Instagram y una agenda bien armada. Diez…</description>
+  </item>
+  <item>
+    <title>Caso de éxito: cómo Beauty Carrasco puso toda su agenda en piloto automático</title>
+    <link>https://www.espressodevs.com/calendi/blog/caso-de-exito-beauty-carrasco</link>
+    <guid>https://www.espressodevs.com/calendi/blog/caso-de-exito-beauty-carrasco</guid>
+    <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Llegaron buscando difusiones y terminaron con migración de datos, recordatorios automáticos y clientas que reservan solas.</description>
+  </item>
+  <item>
+    <title>¿Qué hacer si WhatsApp bloqueó la cuenta de tu negocio?</title>
+    <link>https://www.espressodevs.com/calendi/blog/que-hacer-si-whatsapp-bloqueo-tu-cuenta</link>
+    <guid>https://www.espressodevs.com/calendi/blog/que-hacer-si-whatsapp-bloqueo-tu-cuenta</guid>
+    <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Cómo pedir la revisión, qué no hacer, cómo avisarles a tus clientes tu número nuevo y cómo automatizar WhatsApp por la vía oficial.</description>
+  </item>
+  <item>
+    <title>Las mejores Apps de Turnos para Salones de Uñas y Estética en Uruguay [2026]</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-turnos-salones-unas-estetica-uruguay-2026</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-turnos-salones-unas-estetica-uruguay-2026</guid>
+    <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Precios en dólares, mensajes de WhatsApp, comisiones, IA y una calculadora para saber cuánto te sale según tu salón de uñas o centro de estética.</description>
+  </item>
+  <item>
+    <title>¿Cuál es la diferencia entre la IA de WhatsApp de Meta y la IA de calendi?</title>
+    <link>https://www.espressodevs.com/calendi/blog/ia-whatsapp-meta-vs-ia-calendi</link>
+    <guid>https://www.espressodevs.com/calendi/blog/ia-whatsapp-meta-vs-ia-calendi</guid>
+    <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Qué hace cada una, cuánto cuesta de verdad y por qué la IA de Meta contesta, pero no maneja tu agenda ni tus recordatorios.</description>
+  </item>
+  <item>
+    <title>Las mejores Apps de Turnos para Barberos en Uruguay [2026]</title>
+    <link>https://www.espressodevs.com/calendi/blog/mejores-apps-turnos-barberos-uruguay-2026</link>
+    <guid>https://www.espressodevs.com/calendi/blog/mejores-apps-turnos-barberos-uruguay-2026</guid>
+    <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
+    <description>Precios en dólares, mensajes de WhatsApp, comisiones, IA y una calculadora para saber cuánto te sale según tu barbería.</description>
+  </item>
+</channel>
+</rss>
