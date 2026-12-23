@@ -132,3 +132,5 @@ Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
 
 ## Prensa
 - Datos, logos y contacto (calendi, hecho en Uruguay por EspressoDevs desde febrero de 2025; no es Calendly): https://www.espressodevs.com/calendi/prensa
+- Calculadora de precio por servicio (materiales, tiempo, gastos fijos, comparado con el precio típico en Uruguay): https://www.espressodevs.com/calendi/herramientas/calculadora-de-precio-por-servicio
+- Calculadora de alquiler de sillón (porcentaje o monto fijo): https://www.espressodevs.com/calendi/herramientas/calculadora-alquiler-de-sillon
