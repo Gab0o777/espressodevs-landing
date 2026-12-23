@@ -39,6 +39,8 @@
     { "source": "/calendi/en/", "destination": "/calendi/en/index.html" },
     { "source": "/calendi/herramientas", "destination": "/calendi/herramientas.html" },
     { "source": "/calendi/herramientas/:slug", "destination": "/calendi/herramientas/:slug.html" },
+    { "source": "/calendi/calendi-vs-whatsapp-business", "destination": "/calendi/calendi-vs-whatsapp-business.html" },
+    { "source": "/calendi/calendi-vs-google-calendar", "destination": "/calendi/calendi-vs-google-calendar.html" },
     { "source": "/calendi/calendi-vs-calendly", "destination": "/calendi/calendi-vs-calendly.html" },
     { "source": "/calendi/funciones", "destination": "/calendi/funciones.html" },
     { "source": "/calendi/cambiate-a-calendi", "destination": "/calendi/cambiate-a-calendi.html" },
