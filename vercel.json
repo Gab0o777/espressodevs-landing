@@ -46,6 +46,7 @@
     { "source": "/calendi/temporada/:slug", "destination": "/calendi/temporada/:slug.html" },
     { "source": "/calendi/link-en-bio-para-salones", "destination": "/calendi/link-en-bio-para-salones.html" },
     { "source": "/calendi/academias", "destination": "/calendi/academias.html" },
+    { "source": "/calendi/prensa", "destination": "/calendi/prensa.html" },
     { "source": "/calendi/terminos",   "destination": "/calendi/terminos.html"   },
     { "source": "/calendi/privacidad", "destination": "/calendi/privacidad.html" },
     { "source": "/calendi/ayuda",       "destination": "/calendi/ayuda/index.html" },
