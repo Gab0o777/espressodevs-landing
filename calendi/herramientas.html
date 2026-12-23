@@ -197,11 +197,11 @@
     <section class="rb-hero" style="grid-template-columns:1.3fr .7fr;margin-bottom:10px">
       <div>
         <h1>Herramientas <span>gratis</span> para salones y barberías</h1>
-        <p class="rb-lead">Once herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
+        <p class="rb-lead">Doce herramientas para el día a día de tu negocio: mensajes de WhatsApp, política de cancelación, cuánto te cuestan las ausencias , una lista de precios con QR para el local y una imagen de precios para Instagram. Sin registrarte: todo pasa en tu navegador.</p>
       </div>
       <img src="/calendi/assets/calendi_preparado_tiempo.webp" alt="La mascota de calendi lista para ayudarte" />
     </section>
-    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a><a href="/calendi/herramientas/generador-de-nombres-para-salon">Generador de nombres para salón de uñas, peluquería o barbería</a><a href="/calendi/herramientas/generador-de-bio-de-instagram-para-salones">Generador de bio de Instagram para salones y barberías</a><a href="/calendi/herramientas/calculadora-de-comisiones-para-salones">Calculadora de comisiones para peluquerías, barberías y salones</a></div>
+    <div class="tool-index" role="navigation" aria-label="Herramientas"><a href="/calendi/herramientas/mensaje-recordatorio-turno-whatsapp">Generador de mensajes de recordatorio de turno por WhatsApp</a><a href="/calendi/herramientas/calculadora-de-ausencias">Calculadora: cuánto te cuestan las ausencias de tus clientas</a><a href="/calendi/herramientas/politica-de-cancelacion">Generador de política de cancelación para salones y barberías</a><a href="/calendi/herramientas/mensaje-de-cumpleanos-para-clientas">Mensaje de cumpleaños con descuento para tus clientas</a><a href="/calendi/herramientas/lista-de-precios-con-qr">Lista de precios con QR para imprimir</a><a href="/calendi/herramientas/lista-de-precios-para-instagram">Lista de precios para Instagram (historia o post)</a><a href="/calendi/herramientas/calculadora-de-precio-por-servicio">Calculadora: cuánto cobrar por un servicio de uñas, peluquería o barbería</a><a href="/calendi/herramientas/calculadora-alquiler-de-sillon">Calculadora de alquiler de sillón: porcentaje o monto fijo</a><a href="/calendi/herramientas/generador-de-nombres-para-salon">Generador de nombres para salón de uñas, peluquería o barbería</a><a href="/calendi/herramientas/generador-de-bio-de-instagram-para-salones">Generador de bio de Instagram para salones y barberías</a><a href="/calendi/herramientas/calculadora-de-comisiones-para-salones">Calculadora de comisiones para peluquerías, barberías y salones</a><a href="/calendi/herramientas/calculadora-costo-real-app-de-turnos">¿Cuánto pagás de verdad por tu app de turnos? Calculadora con comisiones</a></div>
     <section class="tool-sec" id="recordatorio"><h2>Generador de recordatorios de turno por WhatsApp</h2><p class="sub">Armá el mensaje de confirmación o recordatorio con tus datos y copialo. Guía: <a href="/calendi/blog/plantillas-recordatorio-turno-whatsapp">12 plantillas para copiar</a>.</p><div class="tool-box" id="tool-reminder">
 <div class="tool-grid">
 <label>Nombre de la clienta<input id="tr-n" value="Lucía"></label>
@@ -393,6 +393,41 @@ $('cm-l').value.split('\n').forEach(function(l){var x=l.split(/\s+-\s+|\s*\|\s*|
 rows+='<tr><td>'+n.replace(/</g,'&lt;')+'</td><td>'+f(v)+'</td><td><strong>'+f(c)+'</strong></td><td>'+f(v-c)+'</td></tr>'});
 $('cm-out').innerHTML='<table style="width:100%;border-collapse:collapse"><tr><th align="left">Profesional</th><th align="left">Facturó</th><th align="left">Comisión</th><th align="left">Queda al local</th></tr>'+rows+'<tr><td><strong>Total</strong></td><td></td><td><strong>'+f(tc)+'</strong></td><td><strong>'+f(tl)+'</strong></td></tr></table>'}
 ['cm-p','cm-m','cm-l'].forEach(function(i){$(i).addEventListener('input',calc)});calc()})();</script>
+</section>
+    <section class="tool-sec" id="costo-apps"><h2>¿Cuánto pagás de verdad por tu app de turnos?</h2><p class="sub">Elegí la app que usás hoy: cargamos su precio de lista y su comisión según tu equipo (podés corregirlos). Te mostramos tu costo real por mes, con la comisión sobre las señas, y cuánto pagarías en calendi.</p>
+<div class="tool-grid">
+<label>Tu app hoy<select id="ca-a"><option value="agendarme">Agendarme</option><option value="agendate">Agendate</option><option value="bookytik">Bookytik</option><option value="booksolut">Booksolut</option><option value="reservasimple">ReservaSimple</option><option value="turnito">Turnito</option><option value="otra">Otra</option></select></label>
+<label>Profesionales en el equipo<input id="ca-n" type="number" value="3" min="1"></label>
+<label>Turnos por mes (en total)<input id="ca-t" type="number" value="250" min="0"></label>
+<label>Señas cobradas online por mes<input id="ca-s" type="number" value="40" min="0"></label>
+<label>Monto promedio de la seña ($U)<input id="ca-m" type="number" value="500" min="0"></label>
+<label>Lo que pagás por mes ($U)<input id="ca-p" type="number" min="0"></label>
+<label>Comisión de la app sobre cobros online (%)<input id="ca-c" type="number" min="0" step="0.5"></label>
+<label>Dólar ($U por USD)<input id="ca-d" type="number" value="40" min="1"></label>
+</div>
+<div id="ca-out" style="background:#F3FBE4;border-left:5px solid #C2F552;border-radius:14px;padding:16px 18px;margin-top:16px;font-size:17px;line-height:1.6"></div>
+<p class="tool-note">Precios de lista que publica cada empresa en su web (diciembre de 2026); pueden cambiar, por eso los podés editar. Si tu app no publica su comisión, cargala vos. No incluye la comisión de Mercado Pago, que pagás con cualquier app. Más detalle en <a href="/calendi/blog/cuanto-cuesta-una-app-de-turnos-uruguay">cuánto cuesta una app de turnos en Uruguay</a>.</p>
+<script>(function(){var $=function(i){return document.getElementById(i)},v=function(i){return parseFloat($(i).value)||0},f=function(x){return '$U '+Math.round(x).toLocaleString('es-UY')};
+function lista(app,n,t,d){
+ if(app==='agendarme')return n===1?[t<=40?0:590,0,t<=40?'Gratis':'Básico']:n<=5?[990,0,'Avanzado']:[1190,0,'Profesional'];
+ if(app==='agendate')return n===1?[990,1,'Inicial']:n<=3?[1890,1,'Equipo']:n<=5?[2490,1,'Pro']:[3890,1,'Plus'];
+ if(app==='bookytik')return n===1?[630,0,'Inicial']:n===2?[1050,0,'Pro']:[2100+Math.max(0,n-4)*50,0,'Multi-sede'];
+ if(app==='booksolut')return n===1?[0,0,'Inicial']:n<=5?[19*d,0,'Profesional (US$ 19)']:[39*d,0,'Empresarial (US$ 39)'];
+ if(app==='reservasimple')return t<=30?[0,0,'Básico']:[13.99*d,0,'Premium (USD 13,99)'];
+ if(app==='turnito')return n<=3&&t<=100?[0,5,'Gratuito']:n<=5&&t<=200?[8*d,3.5,'Plus (USD 8)']:[18*d,1,'Advance (USD 18)'];
+ return null}
+function fill(){var r=lista($('ca-a').value,Math.max(1,Math.round(v('ca-n'))),v('ca-t'),v('ca-d'));if(r){$('ca-p').value=Math.round(r[0]);$('ca-c').value=r[1];$('ca-p').dataset.plan=r[2]}else{$('ca-p').dataset.plan=''}calc()}
+function calc(){var n=Math.max(1,Math.round(v('ca-n'))),t=v('ca-t'),cob=v('ca-s')*v('ca-m'),hoy=v('ca-p')+cob*v('ca-c')/100,com=cob*v('ca-c')/100;
+ var cp=[['Gratis',1,40,0],['Pro',5,300,1050],['Max',10,1000,1590],['Business',1e9,3000,2750]],k=cp[3];
+ for(var i=0;i<cp.length;i++){if(n<=cp[i][1]&&t<=cp[i][2]){k=cp[i];break}}
+ var app=$('ca-a').options[$('ca-a').selectedIndex].text,plan=$('ca-p').dataset.plan,o='';
+ o+='<strong>Hoy con '+app+(plan?' ('+plan+')':'')+':</strong> '+f(hoy)+' por mes'+(com>0?' ('+f(v('ca-p'))+' de abono + '+f(com)+' de comisión sobre las señas)':'')+'.<br>';
+ o+='<strong>Con calendi '+k[0]+':</strong> '+f(k[3])+' por mes, con '+k[2].toLocaleString('es-UY')+' WhatsApp automáticos incluidos y sin comisión sobre las señas.<br>';
+ var dif=hoy-k[3];
+ if(dif>0)o+='<strong>Ahorrás '+f(dif)+' por mes: '+f(dif*12)+' por año.</strong> Y te pasamos tus clientas gratis.';
+ else o+='calendi te cuesta '+f(-dif)+' más por mes, e incluye recordatorio por WhatsApp en cada turno, asistente con IA y fidelización. Probalo 30 días gratis y compará.';
+ $('ca-out').innerHTML=o}
+$('ca-a').addEventListener('change',fill);['ca-n','ca-t','ca-d'].forEach(function(i){$(i).addEventListener('input',fill)});['ca-s','ca-m','ca-p','ca-c'].forEach(function(i){$(i).addEventListener('input',calc)});fill()})();</script>
 </section>
     <section class="rb-sec rb-cta">
       <h2>¿Y si todo esto pasara solo?</h2>
