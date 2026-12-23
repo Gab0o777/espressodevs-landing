@@ -28,6 +28,7 @@ Sitio: https://www.espressodevs.com/calendi/ · Precios: https://www.espressodev
 - Tiempo de espera dentro de un servicio (por ejemplo, mientras actúa el color) en el que se puede agendar otro turno.
 - Duración elegida por la clienta (servicios por bloques), variantes con precio y duración distintos (por ejemplo, por largo de pelo), extras y varios servicios en una misma reserva.
 - Descuentos por servicio, recursos reservables (camilla, mesa, consola), sucursales.
+- Lista de espera: si un día está lleno, la clienta se anota; cuando se libera un horario se le avisa por WhatsApp y la primera que acepta se queda con el turno.
 - Link de reservas 24 h, reglas de cancelación y reagenda, preguntas al reservar, cartel con QR.
 - Seña por Mercado Pago o transferencia; confirmación y recordatorio por WhatsApp con botón «Sí, voy»; recordatorios por email; asistente con IA en WhatsApp.
 - Ficha de clientas, cumpleaños con cupón, tarjeta de sellos, aviso «te toca volver», difusiones por WhatsApp y email.
