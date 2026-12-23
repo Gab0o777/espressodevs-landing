@@ -75,7 +75,7 @@ Versión completa para IA: https://www.espressodevs.com/calendi/llms-full.txt
 
 ## Comparaciones
 
-AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy https://www.espressodevs.com/calendi/alternativa-a-booksy · Fresha https://www.espressodevs.com/calendi/alternativa-a-fresha · Agendarme https://www.espressodevs.com/calendi/alternativa-a-agendarme · ReservaSimple https://www.espressodevs.com/calendi/alternativa-a-reservasimple · Turnito https://www.espressodevs.com/calendi/alternativa-a-turnito · Manaro https://www.espressodevs.com/calendi/alternativa-a-manaro · Agendoro https://www.espressodevs.com/calendi/alternativa-a-agendoro · TurnApp https://www.espressodevs.com/calendi/alternativa-a-turnapp · Bigu https://www.espressodevs.com/calendi/alternativa-a-bigu · Bookytik https://www.espressodevs.com/calendi/alternativa-a-bookytik · Booksolut https://www.espressodevs.com/calendi/alternativa-a-booksolut · Agendate https://www.espressodevs.com/calendi/alternativa-a-agendate
+AgendaPro https://www.espressodevs.com/calendi/alternativa-a-agendapro · Booksy https://www.espressodevs.com/calendi/alternativa-a-booksy · Fresha https://www.espressodevs.com/calendi/alternativa-a-fresha · Agendarme https://www.espressodevs.com/calendi/alternativa-a-agendarme · ReservaSimple https://www.espressodevs.com/calendi/alternativa-a-reservasimple · Turnito https://www.espressodevs.com/calendi/alternativa-a-turnito · Manaro https://www.espressodevs.com/calendi/alternativa-a-manaro · Agendoro https://www.espressodevs.com/calendi/alternativa-a-agendoro · TurnApp https://www.espressodevs.com/calendi/alternativa-a-turnapp · Bigu https://www.espressodevs.com/calendi/alternativa-a-bigu · Bookytik https://www.espressodevs.com/calendi/alternativa-a-bookytik · Booksolut https://www.espressodevs.com/calendi/alternativa-a-booksolut · Agendate https://www.espressodevs.com/calendi/alternativa-a-agendate · Kaptativa https://www.espressodevs.com/calendi/alternativa-a-kaptativa
 
 ## Rubros y directorio
 
@@ -595,7 +595,7 @@ Quiero cambiarme
 - Recordatorio por WhatsApp con botón «Sí, voy», seña por Mercado Pago y asistente con IA que contesta a tus clientas.
 - Fidelización automática: cumpleaños con cupón, tarjeta de sellos y aviso «te toca volver».
 - Soporte por WhatsApp de gente de Uruguay, todos los días, y te lo dejamos funcionando en 15 minutos por videollamada.
-Comparaciones: Agendarme · Booksy · Fresha · AgendaPro · ReservaSimple · Turnito · Bookytik · Booksolut · Agendate
+Comparaciones: Agendarme · Booksy · Fresha · AgendaPro · ReservaSimple · Turnito · Bookytik · Booksolut · Agendate · Kaptativa
 
 ## Preguntas frecuentes
 ¿Pierdo los turnos que ya tengo agendados?
