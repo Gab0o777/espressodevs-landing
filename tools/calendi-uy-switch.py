@@ -28,7 +28,7 @@ def write(path, new, old):
             open(path, 'w').write(new)
 
 # 1. páginas de Calendi
-for path in glob.glob('calendi/**/*.html', recursive=True) + ['calendi/llms.txt']:
+for path in glob.glob('calendi/**/*.html', recursive=True) + ['calendi/llms.txt', 'calendi/llms-full.txt']:
     s = open(path).read()
     n = s.replace(OLD + '/', DOMAIN + '/').replace(OLD + '"', DOMAIN + '"').replace(OLD + '\n', DOMAIN + '\n').replace(OLD + ' ', DOMAIN + ' ')
     n = re.sub(r'href="/calendi/(?!assets/|[^"]*\.(?:css|js|png|jpe?g|webp|svg|mp4|ico|json|txt)")([^"]*)"', r'href="/\1"', n)
