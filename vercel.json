@@ -39,6 +39,7 @@
     { "source": "/calendi/alternativa-a-bigu", "destination": "/calendi/alternativas/alternativa-a-bigu.html" },
     { "source": "/calendi/alternativa-a-bookytik", "destination": "/calendi/alternativa-a-bookytik.html" },
     { "source": "/calendi/alternativa-a-booksolut", "destination": "/calendi/alternativa-a-booksolut.html" },
+    { "source": "/calendi/alternativa-a-agendate", "destination": "/calendi/alternativa-a-agendate.html" },
     { "source": "/calendi/alternativa-a-agendarme", "destination": "/calendi/alternativas/alternativa-a-agendarme.html" },
     { "source": "/calendi/alternativa-a-reservasimple", "destination": "/calendi/alternativas/alternativa-a-reservasimple.html" },
     { "source": "/calendi/en",  "destination": "/calendi/en/index.html" },
