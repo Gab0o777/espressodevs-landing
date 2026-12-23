@@ -59,6 +59,7 @@
     { "source": "/calendi/link-en-bio-para-salones", "destination": "/calendi/link-en-bio-para-salones.html" },
     { "source": "/calendi/academias", "destination": "/calendi/academias.html" },
     { "source": "/calendi/prensa", "destination": "/calendi/prensa.html" },
+    { "source": "/calendi/sobre-calendi", "destination": "/calendi/sobre-calendi.html" },
     { "source": "/calendi/preguntas-frecuentes", "destination": "/calendi/preguntas-frecuentes.html" },
     { "source": "/calendi/llms-full.txt", "destination": "/calendi/llms-full.txt" },
     { "source": "/calendi/novedades", "destination": "/calendi/novedades.html" },

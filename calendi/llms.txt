@@ -190,4 +190,5 @@ Contacto: hola@espressodevs.com · WhatsApp +598 92 364 754
 - Blog, comparativas: https://www.espressodevs.com/calendi/blog/tema-comparativas
 
 ## Prensa
+- Sobre calendi (quién lo hace: EspressoDevs, Uruguay): https://www.espressodevs.com/calendi/sobre-calendi
 - Datos, logos y contacto (calendi, hecho en Uruguay por EspressoDevs desde febrero de 2025; no es Calendly): https://www.espressodevs.com/calendi/prensa
