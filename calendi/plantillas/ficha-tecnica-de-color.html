@@ -161,7 +161,7 @@
 .tpl-actions button{border:0;border-radius:999px;padding:11px 20px;font-weight:800;font-size:15px;cursor:pointer;background:#4F43FD;color:#fff;font-family:inherit}
 .tpl-actions button.alt{background:#C2F552;color:#12175E}
 .small{font-size:14px;color:#4A4A6A}
-@media print{body *{visibility:hidden!important}.tpl,.tpl *{visibility:visible!important}.tpl{position:absolute;left:0;top:0;width:100%;border:0;padding:0;margin:0}.tpl .blank{color:transparent}}
+.tpl-scroll{overflow-x:auto}@media print{.tpl-scroll{overflow:visible!important}body *{visibility:hidden!important}.tpl,.tpl *{visibility:visible!important}.tpl{position:absolute;left:0;top:0;width:100%;border:0;padding:0;margin:0}.tpl .blank{color:transparent}}
 </style>
         <div class="tpl-actions"><button onclick="window.print()">Imprimir o guardar en PDF</button><button class="alt" onclick="navigator.clipboard.writeText(document.getElementById('tpl').innerText.replace(/_{4,}/g,'________'));this.textContent='¡Copiado!'">Copiar el texto para editarlo</button></div>
         <div class="tpl" id="tpl"><h2>Ficha técnica de color</h2>
@@ -169,8 +169,8 @@
 <h3>Diagnóstico</h3>
 <p>Altura de tono natural: <span class="blank short">________</span> &nbsp; % de canas: <span class="blank short">________</span> &nbsp; Largo: <span class="blank short">________</span> &nbsp; Porosidad: ☐ baja ☐ media ☐ alta &nbsp; Químicos previos: <span class="blank">______________________</span></p>
 <p>Alergias o sensibilidad del cuero cabelludo: <span class="blank">______________________</span> &nbsp; Prueba de mechón / alergia: ☐ sí ☐ no</p>
-<table><tr><th>Fecha</th><th>Servicio</th><th>Fórmula (marca, tonos, gramos)</th><th>Oxidante (vol.)</th><th>Tiempo</th><th>Resultado / notas</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr></table></div>
+<div class="tpl-scroll"><table><tr><th>Fecha</th><th>Servicio</th><th>Fórmula (marca, tonos, gramos)</th><th>Oxidante (vol.)</th><th>Tiempo</th><th>Resultado / notas</th></tr>
+<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr></table></div></div>
         <div class="tpl-actions"><button onclick="window.print()">Imprimir o guardar en PDF</button><button class="alt" onclick="navigator.clipboard.writeText(document.getElementById('tpl').innerText.replace(/_{4,}/g,'________'));this.textContent='¡Copiado!'">Copiar el texto para editarlo</button></div>
         <p class="small">Es un modelo orientativo para adaptar a tu negocio, no es asesoramiento legal ni médico. Si tenés dudas, consultalo con un abogado, un escribano o el profesional de la salud que corresponda.</p>
         <h2>Usala con tu agenda</h2>

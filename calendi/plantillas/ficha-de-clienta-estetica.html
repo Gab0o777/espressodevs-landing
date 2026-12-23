@@ -161,7 +161,7 @@
 .tpl-actions button{border:0;border-radius:999px;padding:11px 20px;font-weight:800;font-size:15px;cursor:pointer;background:#4F43FD;color:#fff;font-family:inherit}
 .tpl-actions button.alt{background:#C2F552;color:#12175E}
 .small{font-size:14px;color:#4A4A6A}
-@media print{body *{visibility:hidden!important}.tpl,.tpl *{visibility:visible!important}.tpl{position:absolute;left:0;top:0;width:100%;border:0;padding:0;margin:0}.tpl .blank{color:transparent}}
+.tpl-scroll{overflow-x:auto}@media print{.tpl-scroll{overflow:visible!important}body *{visibility:hidden!important}.tpl,.tpl *{visibility:visible!important}.tpl{position:absolute;left:0;top:0;width:100%;border:0;padding:0;margin:0}.tpl .blank{color:transparent}}
 </style>
         <div class="tpl-actions"><button onclick="window.print()">Imprimir o guardar en PDF</button><button class="alt" onclick="navigator.clipboard.writeText(document.getElementById('tpl').innerText.replace(/_{4,}/g,'________'));this.textContent='¡Copiado!'">Copiar el texto para editarlo</button></div>
         <div class="tpl" id="tpl"><h2>Ficha de clienta · estética</h2>
@@ -169,8 +169,8 @@
 <h3>Antecedentes</h3>
 <p>☐ Embarazo o lactancia ☐ Alergias: <span class="blank">______________________</span> ☐ Medicación: <span class="blank">______________________</span> ☐ Problemas circulatorios ☐ Marcapasos o prótesis metálicas ☐ Enfermedades de la piel ☐ Cirugías recientes: <span class="blank">______________________</span></p>
 <p>Tipo de piel: ☐ normal ☐ seca ☐ grasa ☐ mixta ☐ sensible &nbsp; Objetivo de la clienta: <span class="blank">______________________</span></p>
-<table><tr><th>Sesión</th><th>Fecha</th><th>Tratamiento / aparatología</th><th>Parámetros</th><th>Observaciones</th></tr>
-<tr><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td></tr></table>
+<div class="tpl-scroll"><table><tr><th>Sesión</th><th>Fecha</th><th>Tratamiento / aparatología</th><th>Parámetros</th><th>Observaciones</th></tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr><tr><td>2</td><td></td><td></td><td></td><td></td></tr><tr><td>3</td><td></td><td></td><td></td><td></td></tr><tr><td>4</td><td></td><td></td><td></td><td></td></tr></table></div>
 <div class="firma"><div>Firma de la clienta</div><div>Firma de la profesional</div></div></div>
         <div class="tpl-actions"><button onclick="window.print()">Imprimir o guardar en PDF</button><button class="alt" onclick="navigator.clipboard.writeText(document.getElementById('tpl').innerText.replace(/_{4,}/g,'________'));this.textContent='¡Copiado!'">Copiar el texto para editarlo</button></div>
         <p class="small">Es un modelo orientativo para adaptar a tu negocio, no es asesoramiento legal ni médico. Si tenés dudas, consultalo con un abogado, un escribano o el profesional de la salud que corresponda.</p>
