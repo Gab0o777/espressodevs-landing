@@ -3,7 +3,8 @@
   "redirects": [
     { "source": "/turnix", "destination": "/calendi/", "permanent": true },
     { "source": "/turnix/", "destination": "/calendi/", "permanent": true },
-    { "source": "/turnix/index.html", "destination": "/calendi/", "permanent": true }
+    { "source": "/turnix/index.html", "destination": "/calendi/", "permanent": true },
+    { "source": "/book/:path*", "destination": "https://calendi.espressodevs.com/book/:path*", "permanent": true }
   ],
   "rewrites": [
     { "source": "/",           "destination": "/index.html"             },
