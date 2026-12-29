@@ -26,8 +26,13 @@ Versión completa para IA: https://www.espressodevs.com/calendi/llms-full.txt
 - Señas por Mercado Pago o transferencia, sin comisión de Calendi.
 
 ## Páginas para Uruguay
-- Agenda de turnos online en Uruguay (plan gratis, precios en pesos): https://www.espressodevs.com/calendi/agenda-de-turnos-online-uruguay
-- Sistema de turnos en Montevideo: https://www.espressodevs.com/calendi/sistema-de-turnos-montevideo
+- Calendi en Uruguay: https://www.espressodevs.com/calendi/uy
+- Agenda de turnos online en Uruguay: https://www.espressodevs.com/calendi/uy/agenda-de-turnos
+- Sistema de turnos online en Uruguay: https://www.espressodevs.com/calendi/uy/sistema-de-turnos
+- App de turnos en Uruguay: https://www.espressodevs.com/calendi/uy/app-de-turnos
+- Turnero online en Uruguay: https://www.espressodevs.com/calendi/uy/turnero-online
+- Agenda online gratis en Uruguay: https://www.espressodevs.com/calendi/uy/agenda-online-gratis
+- Sistema de turnos en Montevideo: https://www.espressodevs.com/calendi/uy/sistema-de-turnos-montevideo
 
 ## Respuestas directas (datos de cada web al 27-28/12/2026)
 

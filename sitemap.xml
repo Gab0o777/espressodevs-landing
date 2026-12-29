@@ -1146,13 +1146,43 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.espressodevs.com/calendi/agenda-de-turnos-online-uruguay</loc>
+    <loc>https://www.espressodevs.com/calendi/uy</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.espressodevs.com/calendi/sistema-de-turnos-montevideo</loc>
+    <loc>https://www.espressodevs.com/calendi/uy/agenda-de-turnos</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/uy/sistema-de-turnos</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/uy/app-de-turnos</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/uy/turnero-online</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/uy/agenda-online-gratis</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.espressodevs.com/calendi/uy/sistema-de-turnos-montevideo</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
