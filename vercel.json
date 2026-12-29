@@ -19,6 +19,8 @@
     { "source": "/calendi/sistema-de-turnos-para-unas", "destination": "/calendi/rubros/sistema-de-turnos-para-unas.html" },
     { "source": "/calendi/sistema-de-turnos-para-estetica-y-depilacion", "destination": "/calendi/rubros/sistema-de-turnos-para-estetica-y-depilacion.html" },
     { "source": "/calendi/sistema-de-turnos-para-tatuadores", "destination": "/calendi/rubros/sistema-de-turnos-para-tatuadores.html" },
+    { "source": "/calendi/sistema-de-turnos-montevideo", "destination": "/calendi/rubros/sistema-de-turnos-montevideo.html" },
+    { "source": "/calendi/agenda-de-turnos-online-uruguay", "destination": "/calendi/rubros/agenda-de-turnos-online-uruguay.html" },
     { "source": "/calendi/sistema-de-turnos-para-odontologos", "destination": "/calendi/rubros/sistema-de-turnos-para-odontologos.html" },
     { "source": "/calendi/sistema-de-turnos-para-nutricionistas", "destination": "/calendi/rubros/sistema-de-turnos-para-nutricionistas.html" },
     { "source": "/calendi/sistema-de-turnos-para-peluqueria-canina", "destination": "/calendi/rubros/sistema-de-turnos-para-peluqueria-canina.html" },
