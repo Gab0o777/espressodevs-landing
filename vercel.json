@@ -1,6 +1,7 @@
 {
   "ignoreCommand": "bash vercel-ignore.sh",
   "redirects": [
+    { "source": "/calendi/blog/mejores-sistemas-de-turnos-uruguay-2026", "destination": "/calendi/uy/mejores-agendas-online-uruguay", "permanent": true },
     { "source": "/calendi/sistema-de-turnos-montevideo", "destination": "/calendi/uy/sistema-de-turnos-montevideo", "permanent": true },
     { "source": "/calendi/agenda-de-turnos-online-uruguay", "destination": "/calendi/uy/agenda-de-turnos", "permanent": true },
     { "source": "/turnix", "destination": "/calendi/", "permanent": true },
@@ -21,12 +22,14 @@
     { "source": "/calendi/sistema-de-turnos-para-unas", "destination": "/calendi/rubros/sistema-de-turnos-para-unas.html" },
     { "source": "/calendi/sistema-de-turnos-para-estetica-y-depilacion", "destination": "/calendi/rubros/sistema-de-turnos-para-estetica-y-depilacion.html" },
     { "source": "/calendi/sistema-de-turnos-para-tatuadores", "destination": "/calendi/rubros/sistema-de-turnos-para-tatuadores.html" },
+    { "source": "/calendi/uy/agenda-digital-consultorios", "destination": "/calendi/rubros/uy/agenda-digital-consultorios.html" },
     { "source": "/calendi/uy/sistema-de-turnos-montevideo", "destination": "/calendi/rubros/uy/sistema-de-turnos-montevideo.html" },
     { "source": "/calendi/uy/agenda-online-gratis", "destination": "/calendi/rubros/uy/agenda-online-gratis.html" },
     { "source": "/calendi/uy/turnero-online", "destination": "/calendi/rubros/uy/turnero-online.html" },
     { "source": "/calendi/uy/app-de-turnos", "destination": "/calendi/rubros/uy/app-de-turnos.html" },
     { "source": "/calendi/uy/sistema-de-turnos", "destination": "/calendi/rubros/uy/sistema-de-turnos.html" },
     { "source": "/calendi/uy/agenda-de-turnos", "destination": "/calendi/rubros/uy/agenda-de-turnos.html" },
+    { "source": "/calendi/uy/mejores-agendas-online-uruguay", "destination": "/calendi/rubros/uy/mejores-agendas-online-uruguay.html" },
     { "source": "/calendi/uy", "destination": "/calendi/rubros/uy.html" },
     { "source": "/calendi/sistema-de-turnos-para-odontologos", "destination": "/calendi/rubros/sistema-de-turnos-para-odontologos.html" },
     { "source": "/calendi/sistema-de-turnos-para-nutricionistas", "destination": "/calendi/rubros/sistema-de-turnos-para-nutricionistas.html" },
